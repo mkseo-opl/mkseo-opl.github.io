@@ -8,6 +8,11 @@ tags:
   - News
   - 수상
   - 학회
+image:
+  filename: award.png
+  caption: '우주항공청장 특별상 수상'
+  focal_point: Center
+  preview_only: false
 ---
 
 ![우주항공청장 특별상 수상](award.png)
