@@ -28,18 +28,23 @@ Kyungil University, Gyeongsan, South Korea
 
 ## Work Experience
 
-### Hanwha Aerospace — Senior Researcher
-*2013 – 2025 (13 years)*
+| Period | Organization | Role |
+|--------|-------------|------|
+| Mar 2026 – | Kyungil University (경일대학교) | Assistant Professor — Dept. of Mechanical Engineering / Dept. of Defense Industry Systems (concurrent) |
+| Jul 2017 – Feb 2026 | Hanwha Aerospace (한화에어로스페이스) | Senior Researcher — Space Business Division (Engine Dev. Team / Space Business Team 2, concurrent) |
+| Feb 2013 – Jun 2017 | Hanwha Defense (한화디펜스) | Senior Researcher — Defense Division (Core Technology Team 3) |
 
-| Period | Project |
-|--------|---------|
-| 2021 – 2024 | Korea's first storable 10 N bi-propellant thruster & vacuum hot-firing facility (SPACE PIONEER) |
-| 2022 – 2023 | Defense satellite (425 SAR) propulsion system |
-| 2020 – 2022 | Mono-propellant (hydrazine) thruster performance verification – CAS500-3,4,5 & KOMPSAT-7A |
-| 2018 – 2021 | Danuri (KPLO) lunar orbiter propulsion system — Korea's first |
-| 2017 – 2019 | KOMPSAT-7 LEO satellite propulsion system |
-| 2015 – 2022 | High-response solenoid valve development (classified, defense) |
-| 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster |
+**Selected Projects at Hanwha:**
+
+| Period | Project | Sponsor |
+|--------|---------|---------|
+| 2021 – 2024 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (5 N & 220 N) | KARI |
+| 2022 – 2023 | 425 Program SAR satellite propulsion system | ADD |
+| 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
+| 2018 – 2021 | KPLO / Danuri lunar orbiter propulsion system | KARI |
+| 2017 – 2019 | KOMPSAT-7 LEO satellite propulsion system | KARI |
+| 2015 – 2022 | High-response solenoid valve development (classified, defense) | — |
+| 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster | ADD |
 
 ### International Cooperation
 
@@ -63,50 +68,28 @@ Kyungil University, Gyeongsan, South Korea
 
 ---
 
-## Current Research Projects
-
-| Period | Project | Lead Institution |
-|--------|---------|-----------------|
-| 2025 – | Mars atmospheric Entry-Descent-Landing (EDL) core technology | Inha University |
-| 2025 – | Low-toxicity hypergolic propellant for space transfer vehicle | Korea Aerospace University |
-| 2025 | Lunar lander propulsion system preliminary research | KARI |
-| 2024 – 2025 | Space transfer vehicle mission planning study | Seoul National University |
-
----
-
 ## Awards
 
-| Year | Award |
-|------|-------|
-| 2023 | **Best Presentation Award** – FlowMaster Korea User Conference |
-| 2021 | **Certificate of Outstanding Contribution** in KPLO Program – KARI General Director |
-| 2017 | **Gold Prize** – Hanwha Technology Awards (terminal-phase side-jet thruster) |
-| 2014 | **Top Award in R&D** – Hanwha Challenge Award (active flow control system) |
+| Year | Award | Organization |
+|------|-------|-------------|
+| 2026 | **Minister of Space and Aeronautics Special Award** (1st Place, Shared) — 1st KSAS Aerospace Industry & Policy Paper Competition | Korean Society for Aeronautical & Space Sciences (KSAS) |
+| 2023 | **Best Presentation Award** – FlowMaster Korea User Conference | — |
+| 2021 | **Certificate of Outstanding Contribution** in KPLO Program | KARI General Director |
+| 2017 | **Gold Prize** – Hanwha Technology Awards (terminal-phase side-jet thruster) | Hanwha |
+| 2014 | **Top Award in R&D** – Hanwha Challenge Award (active flow control system) | Hanwha |
 
 ---
 
 ## Professional Activities
 
-| Period | Activity |
-|--------|----------|
-| 2025 – | Reviewer, *Journal of the Korean Society for Aeronautical and Space Sciences* |
-| 2025 – | Official Ambassador, QUA Science Café, Daejeon |
-| 2025 | Planning Committee, K-Startup Rocket Demonstration Support Center |
-| 2016 – | Editorial Board Member, *Mechanical Journal*, Korean Society of Mechanical Engineers |
-
----
-
-## Publications
-
-### SCI Journal
-
-- **Seo, M.**, Bhosale, V.K., Im, H., Kwon, S. (2024). Performance improvement of triglyme-based fuels using an ionic liquid with hydrogen peroxide. *Combustion and Flame*, Vol. 270, 113719.  
-  DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719) *(CiteScore 9.5, IF 5.8)*
-
-### Domestic Journal (KCI)
-
-- Seo, M., Kim, D., Seo, C., Lee, S., Jang, S., Koo, J. (2013). Experimental Study on Pressure Drop Characteristics of Compressible Fluids through Porous Media. *Transactions of the KSME B*, 37(8), 759–765.
-- Ko, J., Seo, M., Lee, K., Baek, K., Jo, S. (2014). One-way Fluid-Structure Interaction Analysis of Side-Thruster Shutter. *Transactions of the KSME A*, 38(12), 1359–1365.
+| Period | Activity | Organization |
+|--------|----------|-------------|
+| 2026 – | Committee Member — Space Aviation Research Facilities & Equipment Review | Korea AeroSpace Administration (KASA) |
+| 2026 – | Committee Member — Defense Technology Classification List Protection Level Evaluation (Rocket Propulsion) | Defense Agency for Technology and Quality (DATQ) |
+| 2026 – | Committee Member — Space Aviation Technology Competitiveness Diagnosis Model | Korea AeroSpace Administration (KASA) |
+| 2025 – | Reviewer, *Journal of the Korean Society for Aeronautical and Space Sciences* | KSAS |
+| 2025 | Planning Committee — K-Startup Rocket Demonstration Support Center | Jeonnam Technopark |
+| 2016 – | Editorial Board Member, *Mechanical Journal* | Korean Society of Mechanical Engineers (KSME) |
 
 ---
 
@@ -117,5 +100,3 @@ Kyungil University, Gyeongsan, South Korea
 | 2025–2026 | Guest Lecturer, "Career Odyssey" program – Sejong University |
 | 2024 | Science mentor, Daejeon Gifted Festival "My Scientist" program |
 | 2023 | Guest Lecture, Bugil Girls' High School – *"Fly Me to the Moon"* |
-| 2022 | Guest Lecture, Bugil High School – *"Space is My Office"* |
-| 2021 | Science classroom mentor, Donghwa Elementary School |
