@@ -46,7 +46,7 @@ The Aerospace Research Facility & Equipment Review Committee was established to 
 
 Prof. Seo's appointment reflects his expertise in space propulsion systems, ground test infrastructure, and liquid rocket propulsion.
 
-*Reference: [Yonhap News — KASA Selects 75 Aerospace Research Facility & Equipment Review Committee Members](https://www.yna.co.kr/view/AKR20261119065200017)*
+📰 [Yonhap News — KASA Selects 75 Aerospace Research Facility & Equipment Review Committee Members](https://www.yna.co.kr/view/AKR20261119065200017)
 
 ---
 ---
@@ -80,4 +80,4 @@ Prof. Seo's appointment reflects his expertise in space propulsion systems, grou
 
 서민교 교수의 위촉은 우주추진시스템, 지상연소시험 인프라 및 액체로켓 추진 분야 전문성을 인정받은 결과입니다.
 
-*참고: [연합뉴스 — 우주청, 우주항공 연구시설·장비 심의위원 75명 선정](https://www.yna.co.kr/view/AKR20261119065200017)*
+📰 [연합뉴스 — 우주청, 우주항공 연구시설·장비 심의위원 75명 선정](https://www.yna.co.kr/view/AKR20261119065200017)
