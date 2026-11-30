@@ -15,6 +15,8 @@ image:
   preview_only: false
 ---
 
+![KASA Committee Appointment Certificate](committee.png)
+
 ## Appointment News
 
 Prof. Minkyo Seo has been appointed as a committee member of the **Korea AeroSpace Administration (KASA) Aerospace Research Facility and Equipment Review Committee**.
