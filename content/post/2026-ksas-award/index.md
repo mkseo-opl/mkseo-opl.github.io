@@ -5,7 +5,7 @@ date: '2026-11-13'
 authors:
   - admin
 tags:
-  - 소식
+  - News
   - 수상
   - 학회
 ---
