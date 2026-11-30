@@ -48,7 +48,7 @@ main:
 
   - name: Projects
     parent: research
-    url: /research/#projects
+    url: /projects/
     weight: 32
 
   # ── PUBLICATIONS ──────────────────────────────────────────────────────────
