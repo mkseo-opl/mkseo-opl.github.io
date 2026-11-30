@@ -10,6 +10,10 @@ tags:
   - 학회
 ---
 
+![우주항공청장 특별상 수상](award.png)
+
+---
+
 ## 수상 소식 / Award News
 
 서민교 교수가 **제1회 항공우주산업 및 정책 논문 경진대회**에서 **우주항공청장 특별상**을 수상하였습니다 (1위 공동 입상).
@@ -35,10 +39,6 @@ Prof. Minkyo Seo received the **Minister of Space and Aeronautics Special Award*
 
 **English**  
 Analysis of Regulatory Framework and Policy Improvement for MMH/NTO Ground Combustion Test Facilities of Space Propulsion Systems — Focusing on Development of Lunar Lander and Orbital Transfer Vehicle Propulsion Systems —
-
----
-
-![우주항공청장 특별상 수상](award.png)
 
 ---
 
