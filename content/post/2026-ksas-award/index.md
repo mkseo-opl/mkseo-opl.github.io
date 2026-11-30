@@ -38,6 +38,10 @@ Analysis of Regulatory Framework and Policy Improvement for MMH/NTO Ground Combu
 
 ---
 
+![우주항공청장 특별상 수상](award.png)
+
+---
+
 *이 연구는 국내 달 착륙선 및 궤도수송선 개발에 필요한 추진시스템 지상연소시험 설비의 인허가 체계를 분석하고, 관련 정책 개선방안을 제시한 논문입니다.*
 
 *This study analyzes the regulatory and certification framework for ground combustion test facilities of space propulsion systems (MMH/NTO) required for Korean lunar lander and orbital transfer vehicle development, and proposes policy improvements.*
