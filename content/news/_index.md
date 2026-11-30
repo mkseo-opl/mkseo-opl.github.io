@@ -17,6 +17,6 @@ sections:
         exclude_future: false
         exclude_past: false
     design:
-      view: article-grid
+      view: compact
       columns: '1'
 ---
