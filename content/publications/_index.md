@@ -9,7 +9,9 @@ sections:
       text: |
         ## International
 
-        *Coming soon — this section will be updated shortly.*
+        ### 2024
+
+        ▪ M. Seo, V. K. Bhosale, H. Im, and S. Kwon, "Performance improvement of triglyme-based fuels using an ionic liquid with hydrogen peroxide," *Combustion and Flame*, vol. 270, 2024. DOI: [10.1016/j.combustflame.2024.113804](https://doi.org/10.1016/j.combustflame.2024.113804)
 
         ## Domestic
 
