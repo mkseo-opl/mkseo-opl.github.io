@@ -5,9 +5,10 @@ sections:
   - block: markdown
     id: faculty
     content:
-      title: Principal Investigator
+      title: Professor
       text: |
         ![Minkyo Seo](/authors/admin/avatar.png)
+
 
         **Minkyo Seo (서민교)**  
         Assistant Professor, Department of Mechanical Engineering  
@@ -33,3 +34,4 @@ sections:
       text: |
         *Coming soon — this section will be updated shortly.*
 ---
+
