@@ -5,7 +5,7 @@ date: '2026-03-01'
 authors:
   - admin
 tags:
-  - 소식
+  - News
 ---
 
 경일대학교 기계공학과에 **궤도추진연구실(OPL, Orbital Propulsion Laboratory)**이 2026년 3월 공식 출범하였습니다.
