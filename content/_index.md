@@ -5,7 +5,7 @@ sections:
   - block: hero
     content:
       title: |
-        Orbital Propulsion Laboratory
+        Orbital Propulsion Lab.
       text: |
         궤도추진연구실 | We develop next-generation orbital propulsion systems for space exploration and national defense - from conventional bipropellants to low-toxicity green alternatives.
       cta:
@@ -30,7 +30,10 @@ sections:
       text: |
         The **Orbital Propulsion Laboratory (OPL, 궤도추진연구실)** at [Kyungil University](https://www.kiu.ac.kr/) focuses on the development and testing of liquid bipropellant and monopropellant systems for space and defense applications.
 
-        Our research spans **green hypergolic propellants**, **Mars EDL propulsion**, **lunar lander systems**, and **MMH/NTO bipropellant thrusters** — building on over a decade of hands-on heritage from Korea's first lunar orbiter (Danuri) and national satellite programs.
+
+
+
+        Our research spans green hypergolic propellants, lunar lander propulsion systems, and MMH/NTO bipropellant thrusters test infrastructure — building on over a decade of hands-on heritage from Korea's first lunar orbiter (Danuri) and national satellite programs.
   - block: collection
     content:
       title: Latest News
@@ -48,14 +51,29 @@ sections:
         **Orbital Propulsion Laboratory (OPL)**  
         궤도추진연구실
 
+
+
+
         📍 경상북도 경산시 하양읍 가마실길 50, 6호관 311호  
         Bldg. 6, Rm. 311, 50 Gamasil-gil, Hayang-eup, Gyeongsan-si, Gyeongsangbuk-do, 38428, Republic of Korea
 
+
+
+
         {{< googlemaps >}}
+
+
+
 
         📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr)  
         📧 [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)
 
+
+
+
         🔗 [LinkedIn](https://www.linkedin.com/in/mkseo-opl/)  
         🆔 [ORCID: 0009-0009-0019-6377](https://orcid.org/0009-0009-0019-6377)
 ---
+
+
+
