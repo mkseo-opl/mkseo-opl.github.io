@@ -20,3 +20,16 @@ header a[href="/"] img {
   max-height: 1.8rem !important;
   width: auto !important;
 }
+
+/* Projects page: reduce heading and table font sizes */
+#section-markdown h2 {
+    font-size: 1.5rem;
+}
+#section-markdown h3 {
+    font-size: 1.1rem;
+}
+#section-markdown table,
+#section-markdown td,
+#section-markdown th {
+    font-size: 0.85rem;
+}
