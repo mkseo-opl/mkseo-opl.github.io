@@ -35,4 +35,6 @@ sections:
         | 2026.10–present | Defense Agency for Technology and Quality (DTaQ)<br>국방기술품질원 | Defense Technology Control List Protection Level Evaluator, Rocket Propulsion<br>국방기술통제목록 보호등급 평가위원 (로켓추진 분야) |
         | 2026.07.01 – 2027.03.31 | Daedeoknet / Korea Innovation Cluster Foundation<br>대덕넷 / 연구개발특구진흥재단 | Operating Committee Member, 2026 Innovation Network – Ddingdong Space Aerospace Council<br>2026년 혁신주체 네트워크 띵동 우주항공 협의체 운영위원 |
         | 2025.07.01–present | Korean Society for Aeronautical and Space Sciences<br>한국항공우주학회 | Peer Reviewer, KSAS Journal (Korean edition)<br>한국항공우주학회지(국문지) 심사위원 |
+        | 2025.03.01 – 2025.12.31 | Jeonnam Technopark<br>전남테크노파크 | Planning Committee Member, K-Startup Rocket Demonstration Support Center Establishment Project<br>K-스타트업로켓 실증 지원센터 구축사업 기획위원 |
+        | 2016.01.01–present | Korean Society of Mechanical Engineers (KSME)<br>대한기계학회 | Editorial Board Member, Journal of the KSME (기계저널)<br>기계저널 편집위원 |
 ---
