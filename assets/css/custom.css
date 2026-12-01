@@ -1,40 +1,12 @@
-/* Google Fonts: IBM Plex Sans (English) + Noto Sans KR (Korean) */
-@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=Noto+Sans+KR:wght@300;400;500;700&display=swap');
-
-:root {
-  --hb-font-family-sans: 'IBM Plex Sans', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
-  --hb-font-heading: 'IBM Plex Sans', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
-  --hb-font-body: 'IBM Plex Sans', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
-  --hb-font-nav: 'IBM Plex Sans', 'Noto Sans KR', ui-sans-serif, system-ui, sans-serif;
-}
-body { font-family: 'IBM Plex Sans', 'Noto Sans KR', sans-serif; }
-:lang(ko), [lang="ko"] { font-family: 'Noto Sans KR', 'IBM Plex Sans', sans-serif; }
-
-/* Navbar logo size */
-nav img.h-8,
-nav img[class*="h-"],
-.navbar img,
-header nav a img,
-header a[href="/"] img {
-  height: 1.8rem !important;
-  max-height: 1.8rem !important;
-  width: auto !important;
-}
-
-/* Projects page: reduce heading and table font sizes */
-#section-markdown h2 {
-    font-size: 1.5rem;
-}
-#section-markdown h3 {
-    font-size: 1.1rem;
-}
-#section-markdown table,
-#section-markdown td,
-#section-markdown th {
-    font-size: 0.85rem;
-}
+/* ── Projects page font sizes ───────────────────────── */
+#section-markdown h2 { font-size: 1.5rem; }
+#section-markdown h3 { font-size: 1.1rem; }
+#section-markdown table, #section-markdown td, #section-markdown th { font-size: 0.85rem; }
 
 /* ── Publications page font sizes ───────────────────────── */
 #journal .prose, #conference .prose { font-size: 0.85rem; }
 #journal .prose h3, #conference .prose h3 { font-size: 1.1rem; }
 #journal .prose h4, #conference .prose h4 { font-size: 0.95rem; }
+
+/* ── Contact section font sizes ─────────────────────────── */
+#contact .prose { font-size: 0.95rem; }
