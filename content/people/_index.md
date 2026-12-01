@@ -26,7 +26,13 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        *Coming soon — this section will be updated shortly.*
+        ![임채정](/people/chaejung-lim/avatar.png)
+
+
+        **임채정 (Chaejung Lim)**  
+        Undergraduate Researcher, Department of Mechanical Engineering  
+        Kyungil University (경일대학교)  
+        🔬 Space Propulsion | 우주추진
   - block: markdown
     id: alumni
     content:
@@ -34,4 +40,3 @@ sections:
       text: |
         *Coming soon — this section will be updated shortly.*
 ---
-
