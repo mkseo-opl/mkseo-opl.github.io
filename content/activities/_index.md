@@ -20,6 +20,7 @@ sections:
 
         | Date | Program / Project | Role | Agency |
         |------|------------------|------|--------|
+        | 2026.06.02 | Space Transportation Technology Competitiveness Assessment Model Development — 1st Subcommittee<br>우주항공 기술경쟁력 진단모델 개발 — 우주수송 분야 1차 분과위원회 | Panel Member<br>분과위원 | Technovation Partners<br>㈜테크노베이션파트너스 |
 
         ---
 
