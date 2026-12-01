@@ -13,7 +13,7 @@ sections:
 
         | Project | Affiliation | Period | Sponsor |
         |---------|------------|--------|---------|
-        | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations (NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토) | PI | 2026.03 – 2026.12 | KIU |
+        | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations<br>NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토 | PI | 2026.03 – 2026.12 | KIU |
         | 불량 자동인식 및 이젝터를 탑재한 이동형 펄스전기장처리기 실증용 컨베이어 수조 시스템 개발 (경일대학교 KIU 앵커사업 K-BIC 기술도약지원프로그램, with ㈜코러싱) | PI | 2026.08 – 2026.12 | KIU |
 
         ---
