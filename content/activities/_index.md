@@ -11,6 +11,7 @@ sections:
 
         | Date | Title | Host / Venue |
         |------|-------|-------------|
+        | 2026.11.20 | Lessons Learned from Space Propulsion System Development: A Practitioner's Perspective | Korea Aerospace Research Institute (KARI) |
 
         ---
 
