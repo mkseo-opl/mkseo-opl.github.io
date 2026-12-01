@@ -33,7 +33,7 @@ sections:
 
 
 
-        **임채정 (Chaejeong Lim)**  
+        **Chaejeong Lim (임채정)**  
         Undergraduate Researcher, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
         📧 [chaejeonglim2547@gmail.com](mailto:chaejeonglim2547@gmail.com)  
