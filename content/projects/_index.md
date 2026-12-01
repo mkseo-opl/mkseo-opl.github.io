@@ -20,7 +20,7 @@ sections:
 
         ## Previous
 
-        ### Hanwha Aerospace / Hanwha Co. (2013–2026)
+        ### Hanwha Aerospace, Space Division (2017–2026)
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
@@ -30,5 +30,10 @@ sections:
         | Development of world-class monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | Participant | 2020–2022 | KARI |
         | Propulsion system development for lunar orbiter (KPLO / Danuri) | Participant | 2018–2021 | KARI |
         | Propulsion system development for KOMPSAT-7 (blow-down type) | Participant | 2017–2019 | KARI |
+
+        ### Hanwha Co., Defense Division (2013–2017)
+
+        | Project | Role | Period | Sponsor |
+        |---------|------|--------|---------|
         | Development of side-jet thrusters for M-SAM Block II terminal-phase interception | Participant | 2013–2017 | ADD |
 ---
