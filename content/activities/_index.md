@@ -27,3 +27,4 @@ sections:
 
         | Period | Organization | Role |
         |--------|-------------|------|
+        | 2026.11.19 – 2028.11.18 | Korea AeroSpace Administration (KASA)<br>우주항공연구개발 연구시설장비 심의위원회 | Review Committee Member<br>심의위원 |
