@@ -11,7 +11,7 @@ sections:
 
         **2024**
 
-        - M. Seo, D. Joo, C. Kim, H. Lim, H. Kim, C. Lee, C. Kim, "Ignition and combustion characteristics of a triglyme/hydrazine hypergolic propellant combination / 트리글라임/하이드라진 접촉점화 추진제의 점화 및 연소 특성," *Combustion and Flame*, Vol. 268, 113719, 2024. DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719)
+        - M. Seo, D. Joo, C. Kim, H. Lim, H. Kim, C. Lee, C. Kim, "Ignition and combustion characteristics of a triglyme/hydrazine hypergolic propellant combination," *Combustion and Flame*, Vol. 268, 113719, 2024. DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719)
 
         ---
 
@@ -42,7 +42,7 @@ sections:
 
         **2021**
 
-        - M. Seo, et al., "Effect of L/D Ratio on Attraction Force and Response Time of Non-Magnetic Material Inserted Solenoid Valve / 비자성체 L/D비에 따른 솔레노이드 밸브 흡인력 및 응답속도," *Proceedings of the Asian Joint Conference on Propulsion and Power (AJCPP)*, 2021.
+        - M. Seo, et al., "Effect of L/D Ratio on Attraction Force and Response Time of Non-Magnetic Material Inserted Solenoid Valve," *Proceedings of the Asian Joint Conference on Propulsion and Power (AJCPP)*, 2021.
 
         ---
 
