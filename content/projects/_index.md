@@ -31,3 +31,4 @@ sections:
         | Propulsion system development for lunar orbiter (KPLO / Danuri) | Participant | 2018–2021 | KARI |
         | Propulsion system development for KOMPSAT-7 (blow-down type) | Participant | 2017–2019 | KARI |
         | Development of side-jet thrusters for M-SAM Block II terminal-phase interception | Participant | 2013–2017 | ADD |
+---
