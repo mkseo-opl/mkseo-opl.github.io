@@ -26,7 +26,7 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        ![임채정](/people/chaejung-lim/avatar.png)
+        👤
 
 
         **임채정 (Chaejung Lim)**  
