@@ -25,7 +25,7 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        <div style="display:flex; align-items:flex-start; gap:1.2rem; margin-bottom:1rem;">
+        <div style="display:flex; align-items:center; gap:1.2rem; margin-bottom:1rem;">
           <img src="/chaejeonglim.png" alt="Chaejeong Lim" style="width:120px; height:155px; object-fit:cover; border-radius:10px; flex-shrink:0;">
           <div>
             <strong>Chaejeong Lim (임채정)</strong><br>
