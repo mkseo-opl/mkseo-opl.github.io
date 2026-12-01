@@ -15,3 +15,13 @@ body {
 :lang(ko), [lang="ko"] {
   font-family: 'Noto Sans KR', 'IBM Plex Sans', sans-serif;
 }
+
+/* Mobile-friendly tables: horizontal scroll */
+article table,
+.markdown-body table,
+.prose table {
+  display: block;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
