@@ -28,14 +28,15 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        👤
+        ![Chaejeong Lim](/assets/media/chaejeonglim.png)
 
 
 
 
-        **임채정 (Chaejung Lim)**  
+        **임채정 (Chaejeong Lim)**  
         Undergraduate Researcher, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
+        📧 [chaejeonglim2547@gmail.com](mailto:chaejeonglim2547@gmail.com)  
         🔬 Space Propulsion | 우주추진
   - block: markdown
     id: alumni
@@ -44,4 +45,3 @@ sections:
       text: |
         *Currently on the launchpad. First alumni expected T+4 years. 🚀*
 ---
-
