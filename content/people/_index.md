@@ -28,7 +28,7 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        ![Chaejeong Lim](/assets/media/chaejeonglim.png)
+        ![Chaejeong Lim](/media/chaejeonglim.png)
 
 
 
