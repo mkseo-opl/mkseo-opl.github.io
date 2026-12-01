@@ -10,6 +10,8 @@ sections:
         ![Minkyo Seo](/authors/admin/avatar.png)
 
 
+
+
         **Minkyo Seo (서민교)**  
         Assistant Professor, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
@@ -29,6 +31,8 @@ sections:
         👤
 
 
+
+
         **임채정 (Chaejung Lim)**  
         Undergraduate Researcher, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
@@ -38,5 +42,6 @@ sections:
     content:
       title: Alumni
       text: |
-        *Coming soon — this section will be updated shortly.*
+        *Currently on the launchpad. First alumni expected T+4 years. 🚀*
 ---
+
