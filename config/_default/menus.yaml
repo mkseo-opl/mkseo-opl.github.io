@@ -72,6 +72,27 @@ main:
     url: /news/
     weight: 50
 
+  # ── ACTIVITIES ────────────────────────────────────────────────────────────
+  - name: Activities
+    identifier: activities
+    url: /activities/
+    weight: 55
+
+  - name: Invited Talks & Seminars
+    parent: activities
+    url: /activities/#talks
+    weight: 56
+
+  - name: Review & Evaluation
+    parent: activities
+    url: /activities/#review
+    weight: 57
+
+  - name: Committee & Professional Service
+    parent: activities
+    url: /activities/#service
+    weight: 58
+
   # ── CONTACT ───────────────────────────────────────────────────────────────
   - name: Contact
     url: /#contact
