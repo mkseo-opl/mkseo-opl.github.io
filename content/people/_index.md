@@ -9,9 +9,6 @@ sections:
       text: |
         ![Minkyo Seo](/authors/admin/avatar.png)
 
-
-
-
         **Minkyo Seo (서민교)**  
         Assistant Professor, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
@@ -28,16 +25,16 @@ sections:
     content:
       title: Undergraduate Students
       text: |
-        ![Chaejeong Lim](/chaejeonglim.png)
-
-
-
-
-        **Chaejeong Lim (임채정)**  
-        Undergraduate Researcher, Department of Mechanical Engineering  
-        Kyungil University (경일대학교)  
-        📧 [chaejeonglim2547@gmail.com](mailto:chaejeonglim2547@gmail.com)  
-        🔬 Space Propulsion | 우주추진
+        <div style="display:flex; align-items:flex-start; gap:1.2rem; margin-bottom:1rem;">
+          <img src="/chaejeonglim.png" alt="Chaejeong Lim" style="width:100px; height:130px; object-fit:cover; border-radius:10px; flex-shrink:0;">
+          <div>
+            <strong>Chaejeong Lim (임채정)</strong><br>
+            Undergraduate Researcher, Department of Mechanical Engineering<br>
+            Kyungil University (경일대학교)<br>
+            📧 <a href="mailto:chaejeonglim2547@gmail.com">chaejeonglim2547@gmail.com</a><br>
+            🔬 Space Propulsion | 우주추진
+          </div>
+        </div>
   - block: markdown
     id: alumni
     content:
