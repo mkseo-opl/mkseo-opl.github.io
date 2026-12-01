@@ -26,11 +26,10 @@ sections:
       title: Undergraduate Students
       text: |
         <div style="display:flex; align-items:flex-start; gap:1.2rem; margin-bottom:1rem;">
-          <img src="/chaejeonglim.png" alt="Chaejeong Lim" style="width:100px; height:130px; object-fit:cover; border-radius:10px; flex-shrink:0;">
+          <img src="/chaejeonglim.png" alt="Chaejeong Lim" style="width:120px; height:155px; object-fit:cover; border-radius:10px; flex-shrink:0;">
           <div>
             <strong>Chaejeong Lim (임채정)</strong><br>
             Undergraduate Researcher, Department of Mechanical Engineering<br>
-            Kyungil University (경일대학교)<br>
             📧 <a href="mailto:chaejeonglim2547@gmail.com">chaejeonglim2547@gmail.com</a><br>
             🔬 Space Propulsion | 우주추진
           </div>
