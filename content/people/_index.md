@@ -29,9 +29,11 @@ sections:
           <img src="/chaejeonglim.png" alt="Chaejeong Lim" style="width:120px; height:155px; object-fit:cover; border-radius:10px; flex-shrink:0;">
           <div>
             <strong>Chaejeong Lim (임채정)</strong><br>
-            Undergraduate Researcher, Department of Mechanical Engineering<br>
-            📧 <a href="mailto:chaejeonglim2547@gmail.com">chaejeonglim2547@gmail.com</a><br>
-            🔬 Space Propulsion | 우주추진
+            <span style="font-size:0.85em;">
+              Undergraduate Researcher, Department of Mechanical Engineering<br>
+              📧 <a href="mailto:chaejeonglim2547@gmail.com">chaejeonglim2547@gmail.com</a><br>
+              🔬 Space Propulsion | 우주추진
+            </span>
           </div>
         </div>
   - block: markdown
