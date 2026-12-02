@@ -9,6 +9,7 @@ tags:
   - 강의
   - 초청강의
 image:
+  filename: sejong.png
   caption: 'Guest Lecture at Sejong University (2026.03.11)'
   focal_point: Center
   preview_only: false
