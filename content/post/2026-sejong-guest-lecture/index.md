@@ -25,8 +25,6 @@ Prof. Minkyo Seo delivered an invited guest lecture at **Sejong University** as 
 **Topic:** The Future of Korea's Space Market and Career Prospects  
 (대한민국 우주시장의 미래와 취업 전망)
 
-> Prof. Seo was formally invited via an official letter from Sejong University's Daeyang Humanity College addressed to the Department of Mechanical and Electrical Engineering, Kyungil University.
-
 ---
 
 ## 세종대학교 초청강의 — 진로오딧세이
@@ -37,5 +35,3 @@ Prof. Minkyo Seo delivered an invited guest lecture at **Sejong University** as 
 **장소:** 세종대학교 대양 AI 센터 B106호  
 **대상:** 전공무관 학부 2~4학년 (약 200명)  
 **주제:** 대한민국 우주시장의 미래와 취업 전망
-
-> 세종대학교 대양휴머니티칼리지는 경일대학교 기계전기공학부 앞으로 공문을 발송하여 서민교 교수를 외부 초청강사로 요청하였습니다.
