@@ -1,6 +1,6 @@
 ---
-title: 'Guest Lecture at Sejong University — Career Odyssey Program'
-summary: 'Prof. Minkyo Seo delivered an invited guest lecture at Sejong University on the future of Korea\'s space industry and career prospects for students (Mar 11, 2026).'
+title: "Guest Lecture at Sejong University — Career Odyssey Program"
+summary: "Prof. Minkyo Seo delivered an invited guest lecture at Sejong University on the future of Korea's space industry and career prospects for students (Mar 11, 2026)."
 date: '2026-03-11'
 authors:
   - admin
