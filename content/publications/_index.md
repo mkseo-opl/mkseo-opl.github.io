@@ -162,4 +162,27 @@ sections:
           손민, 서민교, 구자예, 조원국, 설우석, "재생냉각 액체로켓엔진의 연소기 형상결정을 위한 선행설계 방안," *한국추진공학회 추계학술대회*, pp. 37–42, 2010.
 
           CFKO: [CFKO201032164217946](https://www.koreascience.kr/article/CFKO201032164217946.page)
+
+  - block: markdown
+    id: ip
+    content:
+      title: Intellectual Property
+      text: |
+        ### Patents
+
+        | Status | Title | Date | Country | Registration No. | Inventor Rank |
+        |--------|-------|------|---------|-----------------|---------------|
+        | Registered | Coaxial Injector<br>동축형 인젝터 | 2013-09-01 | Republic of Korea | 10-1438511-0000 | 3rd |
+
+
+  - block: markdown
+    id: ip
+    content:
+      title: Intellectual Property
+      text: |
+        ### Patents
+
+        | Status | Title | Date | Country | Registration No. | Inventor Rank |
+        |--------|-------|------|---------|-----------------|---------------|
+        | Registered | Coaxial Injector<br>동축형 인젝터 | 2013-09-01 | Republic of Korea | 10-1438511-0000 | 3rd |
 ---
