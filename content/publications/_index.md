@@ -170,19 +170,7 @@ sections:
       text: |
         ### Patents
 
-        | Status | Title | Date | Country | Registration No. | Inventor Rank |
-        |--------|-------|------|---------|-----------------|---------------|
-        | Registered | Coaxial Injector<br>동축형 인젝터 | 2013-09-01 | Republic of Korea | 10-1438511-0000 | 3rd |
+        - **Registered** | Coaxial Injector (동축형 인젝터) | 2013-09-01 | Republic of Korea | No. 10-1438511-0000 | 3rd Inventor
 
-
-  - block: markdown
-    id: ip
-    content:
-      title: Intellectual Property
-      text: |
-        ### Patents
-
-        | Status | Title | Date | Country | Registration No. | Inventor Rank |
-        |--------|-------|------|---------|-----------------|---------------|
-        | Registered | Coaxial Injector<br>동축형 인젝터 | 2013-09-01 | Republic of Korea | 10-1438511-0000 | 3rd |
+          DOI: [10.8080/1020120058364](https://doi.org/10.8080/1020120058364)
 ---
