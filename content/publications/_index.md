@@ -7,16 +7,16 @@ sections:
     content:
       title: Journal Papers
       text: |
-        ### International <span style="background:#1565c0;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">SCI</span>
+        ### International
 
         **2024**
 
         - M. Seo, D. Joo, C. Kim, H. Lim, H. Kim, C. Lee, C. Kim, "Ignition and combustion characteristics of a triglyme/hydrazine hypergolic propellant combination," *Combustion and Flame*, Vol. 268, 113719, 2024.
-          DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719)
+          DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719) <span style="background:#1565c0;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">SCIE</span>
 
         ---
 
-        ### Domestic <span style="background:#2e7d32;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">KCI</span>
+        ### Domestic
 
         **2014**
 
@@ -24,7 +24,7 @@ sections:
 
           고준복, 서민교, 이경호, 백기봉, 조승환, "측추력기 Shutter의 단방향 유체-구조 연성해석에 관한 연구," *대한기계학회논문집A*, Vol. 38, No. 12, pp. 1359–1365, 2014.
 
-          DOI: [10.3795/KSME-A.2014.38.12.1359](https://doi.org/10.3795/KSME-A.2014.38.12.1359)
+          DOI: [10.3795/KSME-A.2014.38.12.1359](https://doi.org/10.3795/KSME-A.2014.38.12.1359) <span style="background:#2e7d32;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">KCI</span> <span style="background:#e65100;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">Scopus</span>
 
         **2013**
 
@@ -32,7 +32,7 @@ sections:
 
           서민교, 김도헌, 서진성, 이상연, 장재원, 구자예, "다공성재를 통과하는 압축성 유체의 압력강하에 관한 실험적 연구," *대한기계학회논문집B*, Vol. 37, No. 8, pp. 759–765, 2013.
 
-          DOI: [10.3795/KSME-B.2013.37.8.759](https://doi.org/10.3795/KSME-B.2013.37.8.759)
+          DOI: [10.3795/KSME-B.2013.37.8.759](https://doi.org/10.3795/KSME-B.2013.37.8.759) <span style="background:#2e7d32;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">KCI</span> <span style="background:#e65100;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">Scopus</span>
 
         **2012**
 
