@@ -7,7 +7,7 @@ sections:
     content:
       title: Journal Papers
       text: |
-        ### International
+        ### International <span style="background:#1565c0;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">SCI</span>
 
         **2024**
 
@@ -16,7 +16,7 @@ sections:
 
         ---
 
-        ### Domestic
+        ### Domestic <span style="background:#2e7d32;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">KCI</span>
 
         **2014**
 
