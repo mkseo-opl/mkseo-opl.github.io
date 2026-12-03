@@ -5,7 +5,7 @@ date: '2026-11-19'
 authors:
   - admin
 tags:
-  - News
+  - Announcement
   - 위촉
   - 학회
 image:
