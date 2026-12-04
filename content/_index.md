@@ -54,6 +54,18 @@ sections:
 
 
 
+        📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr)  
+        📧 [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)
+
+
+
+
+        🔗 [LinkedIn](https://www.linkedin.com/in/mkseo-opl/)  
+        🆔 [ORCID: 0009-0009-0019-6377](https://orcid.org/0009-0009-0019-6377)
+
+
+
+
         📍 경상북도 경산시 하양읍 가마실길 50, 6호관 311호  
         Bldg. 6, Rm. 311, 50 Gamasil-gil, Hayang-eup, Gyeongsan-si, Gyeongsangbuk-do, 38428, Republic of Korea
 
@@ -66,16 +78,4 @@ sections:
 
 
         {{< youtube pYCRx9tbVz0 >}}
-
-
-
-
-        📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr)  
-        📧 [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)
-
-
-
-
-        🔗 [LinkedIn](https://www.linkedin.com/in/mkseo-opl/)  
-        🆔 [ORCID: 0009-0009-0019-6377](https://orcid.org/0009-0009-0019-6377)
 ---
