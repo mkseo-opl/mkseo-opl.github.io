@@ -40,7 +40,7 @@ Kyungil University, Gyeongsan, South Korea
 
 | Period | Project | Sponsor |
 |--------|---------|---------|
-| 2021 – 2024 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (10 N) <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
+| 2021 – 2025 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (10 N) <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
 | 2022 – 2023 | 425 Program SAR satellite propulsion system | ADD |
 | 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
 | 2018 – 2021 | KPLO (Korea Pathfinder Lunar Orbiter) / Danuri lunar orbiter propulsion system <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
