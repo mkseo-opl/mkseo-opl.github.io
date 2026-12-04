@@ -4,9 +4,9 @@
 #section-markdown table, #section-markdown td, #section-markdown th { font-size: 0.85rem; }
 
 /* ── Publications page font sizes ───────────────────────── */
-#journal .prose, #conference .prose { font-size: 0.85rem; }
-#journal .prose h3, #conference .prose h3 { font-size: 1.1rem; }
-#journal .prose h4, #conference .prose h4 { font-size: 0.95rem; }
+#journal .prose, #conference .prose, #ip .prose { font-size: 0.85rem; }
+#journal .prose h3, #conference .prose h3, #ip .prose h3 { font-size: 1.1rem; }
+#journal .prose h4, #conference .prose h4, #ip .prose h4 { font-size: 0.95rem; }
 
 /* ── Contact section font sizes ─────────────────────────── */
 #contact .prose { font-size: 0.95rem; }
