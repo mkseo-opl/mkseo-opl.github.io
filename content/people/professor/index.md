@@ -61,12 +61,11 @@ Kyungil University, Gyeongsan, South Korea
 
 ## Research Interests
 
-- Liquid rocket propulsion systems
-- Satellite & in-space propulsion
-- Low-toxicity hypergolic propellants (triglyme/HTP)
-- Bipropellant combustion — MMH/NTO, MON
-- Mars EDL & lunar lander propulsion
+- Satellite, OTV & in-space propulsion
+- Low-toxicity hypergolic propellants (HTP-based)
+- Bipropellant combustion — MMH/NTO
 - Defense propulsion programs
+- Liquid rocket propulsion systems
 
 ---
 
@@ -75,7 +74,7 @@ Kyungil University, Gyeongsan, South Korea
 | Year | Award | Organization |
 |------|-------|-------------|
 | 2026 | **Minister of Space and Aeronautics Special Award** (1st Place, Shared) — 1st KSAS Aerospace Industry & Policy Paper Competition | Korean Society for Aeronautical & Space Sciences (KSAS) |
-| 2023 | **Best Presentation Award** – FlowMaster Korea User Conference | — |
+| 2023 | **Best Presentation Award** – FlowMaster Korea User Conference | FlowMaster Korea |
 | 2021 | **Certificate of Outstanding Contribution** in KPLO Program | KARI General Director |
 | 2017 | **Gold Prize** – Hanwha Technology Awards (terminal-phase side-jet thruster) | Hanwha |
 | 2014 | **Top Award in R&D** – Hanwha Challenge Award (active flow control system) | Hanwha |
