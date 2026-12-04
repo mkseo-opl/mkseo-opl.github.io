@@ -40,15 +40,15 @@ Kyungil University, Gyeongsan, South Korea
 
 | Period | Project | Sponsor |
 |--------|---------|---------|
+| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing | KASA |
+| 2025 | Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program | KARI |
 | 2021 – 2025 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (10 N) <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
 | 2022 – 2023 | 425 Program SAR satellite propulsion system | ADD |
 | 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
 | 2018 – 2021 | KPLO (Korea Pathfinder Lunar Orbiter) / Danuri lunar orbiter propulsion system <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
-| 2017 – 2019 | KOMPSAT-7 LEO satellite propulsion system | KARI |
+| 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
 | 2015 – 2022 | High-response solenoid valve development (classified, defense) | ADD |
 | 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster | ADD |
-| 2025 | Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program | KARI |
-| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing | KASA |
 
 ### International Cooperation
 
