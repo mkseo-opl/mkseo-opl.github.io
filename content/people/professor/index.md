@@ -24,6 +24,8 @@ Kyungil University, Gyeongsan, South Korea
 - **PhD Thesis:** Development of Triglyme-based Low-toxicity Hypergolic Fuel for Space Propulsion
 - **MS Thesis:** Experimental Study on Pressure Drop Characteristics of Compressible Fluids through Porous Media
 
+**Advisor:** PhD — Sejin Kwon · MS — Jaye Koo
+
 ---
 
 ## Work Experience
@@ -32,7 +34,7 @@ Kyungil University, Gyeongsan, South Korea
 |--------|-------------|------|
 | Mar 2026 – | Kyungil University (경일대학교) | Assistant Professor — Dept. of Mechanical Engineering / Dept. of Defense Industry Systems (concurrent) |
 | Jul 2017 – Feb 2026 | Hanwha Aerospace (한화에어로스페이스) | Senior Researcher — Space Business Division (Engine Dev. Team / Space Business Team 2, concurrent) |
-| Feb 2013 – Jun 2017 | Hanwha Defense (한화디펜스) | Senior Researcher — Defense Division (Core Technology Team 3) |
+| Feb 2013 – Jun 2017 | Hanwha / Defense Division (한화 / 방산부문) | Researcher — Defense Division (Core Technology Team 3) |
 
 **Selected Projects at Hanwha:**
 
