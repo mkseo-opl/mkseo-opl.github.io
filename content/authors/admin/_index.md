@@ -66,7 +66,9 @@ work:
       Department of Mechanical and Electrical Engineering / Department of Defense Industry Systems (concurrent).
       기계전기공학부 / 방위산업시스템학과 (겸임)
       
-      **Research Project (2025):** Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program — KARI
+      **Research Projects:**
+      - 2025 Jul – 2026 Feb: 2025 Space Challenge Program (Mars EDL) — Development of core EDL technologies for Mars exploration (entry, descent & landing) · KASA
+      - 2025: Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program · KARI
   - position: Senior Researcher | 수석연구원
     company_name: Hanwha Aerospace (한화에어로스페이스)
     company_url: 'https://www.hanwhaaerospace.com/'
