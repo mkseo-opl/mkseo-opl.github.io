@@ -47,8 +47,8 @@ Kyungil University, Gyeongsan, South Korea
 | 2017 – 2019 | KOMPSAT-7 LEO satellite propulsion system | KARI |
 | 2015 – 2022 | High-response solenoid valve development (classified, defense) | ADD |
 | 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster | ADD |
-| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing | KASA |
 | 2025 | Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program | KARI |
+| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing | KASA |
 
 ### International Cooperation
 
