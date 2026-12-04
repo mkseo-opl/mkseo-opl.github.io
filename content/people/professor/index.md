@@ -52,7 +52,7 @@ Kyungil University, Gyeongsan, South Korea
 
 | Year | Partner | Activity |
 |------|---------|----------|
-| 2023 | **ArianeGroup** (Germany) | Technical support & co-development of TMR for MMH/NTO thruster; on-site review at Lampoldshausen |
+| 2022–2024 | **ArianeGroup** (Germany) | Technical support & co-development of TMR for MMH/NTO thruster; on-site review at Lampoldshausen |
 | 2018 | **ArianeGroup** (Germany) | Co-design of PCA for Danuri lunar orbiter |
 | 2023 | **Thales Alenia Space** (Italy) | Technical OJT for 425 SAR satellite propulsion system |
 | 2017 | **ATK / VACCO / Moog / Taber** (USA) | Pre-Shipment Review (PSR) for KOMPSAT-7 key components |
