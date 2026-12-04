@@ -87,7 +87,7 @@ Kyungil University, Gyeongsan, South Korea
 
 | Period | Activity | Organization |
 |--------|----------|-------------|
-| 2026 – | Committee Member — Space Aviation Research Facilities & Equipment Review | Korea AeroSpace Administration (KASA) |
+| 2026.09 – 2028.08 | Committee Member — Aerospace Research Facilities & Equipment Review | Korea AeroSpace Administration (KASA) |
 | 2026 – | Committee Member — Defense Technology Classification List Protection Level Evaluation (Rocket Propulsion) | Defense Agency for Technology and Quality (DATQ) |
 | 2026 – | Committee Member — Space Aviation Technology Competitiveness Diagnosis Model | Korea AeroSpace Administration (KASA) |
 | 2025 – | Reviewer, *Journal of the Korean Society for Aeronautical and Space Sciences* | KSAS |
