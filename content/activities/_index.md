@@ -56,4 +56,26 @@ sections:
         | Period | Organization | Role |
         |--------|-------------|------|
         | 2025.03.01 – 2025.12.31 | Jeonnam Technopark<br>전남테크노파크 | Planning Committee Member, K-Startup Rocket Demonstration Support Center Establishment Project<br>K-스타트업로켓 실증 지원센터 구축사업 기획위원 |
+        ---
+
+        ## Awards & Honors {#awards}
+
+        | Year | Award | Organization |
+        |------|-------|-------------|
+        | 2026 | Minister of Space and Aeronautics Special Award (1st Place, Shared) — 1st KSAS Aerospace Industry & Policy Paper Competition<br>제1회 항공우주산업·정책 논문경진대회 1위 (장관상, 공동수상) | Korean Society for Aeronautical & Space Sciences (KSAS)<br>한국항공우주학회 |
+        | 2023 | Best Presentation Award — FlowMaster Korea User Conference (FMK 2023)<br>참가자 선정 최우수 발표자 — 플로우마스터코리아 유저컨퍼런스 | FlowMaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
+        | 2021 | Certificate of Outstanding Contribution — KPLO (Danuri) Program<br>달 탐사 궤도선(다누리) 사업 유공 감사패 | KARI General Director<br>한국항공우주연구원장 |
+        | 2017 | Gold Prize — Hanwha Technology Awards (terminal-phase side-jet thruster)<br>한화 기술상 금상 (종말유도용 측추력기) | Hanwha<br>한화 |
+        | 2014 | Top Award in R&D — Hanwha Challenge Award (active flow control system)<br>한화 챌린지 대상 — R&D 부문 (능동유동제어 시스템) | Hanwha<br>한화 |
+
+        ---
+
+        ## Outreach & Mentoring {#outreach}
+
+        | Year | Activity |
+        |------|---------|
+        | 2025 – | Official Ambassador, Science Café QuA (Garage.M) — Public Science Culture Outreach<br>과학카페 QuA (Garage.M) 공식 홍보대사 — 과학문화 대중 소통 |
+        | 2024 | Science Mentor, Daejeon Gifted Festival "My Scientist" Program<br>대전 영재축전 "나의 과학자" 과학멘토 |
+        | 2023 | Guest Lecture, Bugil Girls' High School — "Fly Me to the Moon"<br>부길여자고등학교 초청 특강 — "Fly Me to the Moon" |
+
 ---
