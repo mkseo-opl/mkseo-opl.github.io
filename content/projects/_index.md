@@ -28,7 +28,6 @@ sections:
         | Lunar Exploration Phase 2 — Preliminary Research on Propulsion System for Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 추진시스템 선행연구 | Participant | 2025.01 – 2025.05 | KARI |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | Participant (Lead: Seoul National Univ.) | 2024.10 – 2025.07 | KASA |
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선 30N급 추력기 개발 및 추진시스템 개발 | Participant | 2018.01 – 2021.12 | KARI |
-        | KOMPSAT-7 Propulsion Subsystem (Engineering Model & Flight Model)<br>다목적실용위성 7호 추진계 엔지니어링모델·비행모델 | Participant | 2018.02 – 2020.02 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (Flight Model) Development<br>다목적실용위성 7호 추진시스템 비행모델 개발 | Participant | 2017.07 – 2021.10 | KARI |
 
         ### Hanwha Co., Defense Division (2013–2017)
