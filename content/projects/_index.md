@@ -15,8 +15,6 @@ sections:
         |---------|------|--------|---------|
         | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations<br>NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토 | PI | 2026.03 – 2026.12 | KIU |
         | Development of a Mobile Conveyor-Tank System for Pulsed Electric Field (PEF) Field Demonstration, Equipped with an Automatic Defect Recognition and Ejector<br>불량 자동인식 및 이젝터를 탑재한 이동형 펄스전기장처리기 실증용 컨베이어 수조 시스템 개발 | PI | 2026.08 – 2026.12 | KIU |
-        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | PI | 2021.05 – 2025.12 | KASA |
-
         ---
 
         ## Previous
@@ -25,7 +23,6 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
-        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | PI | 2021.05 – 2025.12 | KASA |
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | Participant (Lead: Inha Univ.) | 2025 – 2026 | KASA |
         | Lunar Exploration Phase 2 — Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 | Participant | 2025.03 – 2026.02 | KASA |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | PI | 2024.10 – 2025.07 | KASA |
