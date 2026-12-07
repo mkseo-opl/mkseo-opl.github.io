@@ -30,6 +30,16 @@ Kyungil University, Gyeongsan, South Korea
 
 ---
 
+## Research Interests
+
+- Satellite, OTV & in-space propulsion
+- Low-toxicity hypergolic propellants (HTP-based)
+- Bipropellant combustion — MMH/NTO
+- Defense propulsion programs
+- Liquid rocket propulsion systems
+
+---
+
 ## Work Experience
 
 | Period | Organization | Role |
@@ -53,7 +63,7 @@ Kyungil University, Gyeongsan, South Korea
 
 → [Full project list](/projects/)
 
-### International Cooperation
+## International Cooperation
 
 | Year | Partner | Activity |
 |------|---------|----------|
@@ -62,17 +72,6 @@ Kyungil University, Gyeongsan, South Korea
 | 2018 | **ArianeGroup** (Germany) | Co-design of PCA for Danuri lunar orbiter |
 | 2023 | **Thales Alenia Space** (Italy) | Technical OJT for 425 SAR satellite propulsion system |
 | 2017 | **ATK / VACCO / Moog / Taber** (USA) | Pre-Shipment Review (PSR) for KOMPSAT-7 key components |
-
----
-
-## Research Interests
-
-- Satellite, OTV & in-space propulsion
-- Low-toxicity hypergolic propellants (HTP-based)
-- Bipropellant combustion — MMH/NTO
-- Defense propulsion programs
-- Liquid rocket propulsion systems
-
 
 ---
 
