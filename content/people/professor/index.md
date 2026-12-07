@@ -11,6 +11,8 @@ Kyungil University, Gyeongsan, South Korea
 📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr) · [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)  
 🔗 [LinkedIn](https://www.linkedin.com/in/mkseo-opl/) · [ORCID](https://orcid.org/0009-0009-0019-6377)
 
+*Specialist in chemical space propulsion with broad hands-on experience across mono- and bipropellant systems. The only academic in Korea with direct industry experience in toxic propellants (hydrazine and MMH/NTO), and an active researcher in hydrogen peroxide-based green hypergolic propellants.*
+
 ---
 
 ## Education
