@@ -73,38 +73,9 @@ Kyungil University, Gyeongsan, South Korea
 - Defense propulsion programs
 - Liquid rocket propulsion systems
 
----
-
-## Awards
-
-| Year | Award | Organization |
-|------|-------|-------------|
-| 2026 | **Minister of Space and Aeronautics Special Award** (1st Place, Shared) — 1st KSAS Aerospace Industry & Policy Paper Competition | Korean Society for Aeronautical & Space Sciences (KSAS) |
-| 2023 | **Best Presentation Award** – FlowMaster Korea User Conference | FlowMaster Korea |
-| 2021 | **Certificate of Outstanding Contribution** in KPLO Program | KARI General Director |
-| 2017 | **Gold Prize** – Hanwha Technology Awards (terminal-phase side-jet thruster) | Hanwha |
-| 2014 | **Top Award in R&D** – Hanwha Challenge Award (active flow control system) | Hanwha |
 
 ---
 
-## Professional Activities
+## Awards, Activities & Outreach
 
-| Period | Activity | Organization |
-|--------|----------|-------------|
-| 2026.09 – 2028.08 | Committee Member — Aerospace Research Facilities & Equipment Review | Korea AeroSpace Administration (KASA) |
-| 2026 – | Committee Member — Defense Technology Classification List Protection Level Evaluation (Rocket Propulsion) | Defense Agency for Technology and Quality (DATQ) |
-| 2026 – | Committee Member — Space Aviation Technology Competitiveness Diagnosis Model | Korea AeroSpace Administration (KASA) |
-| 2025 – | Reviewer, *Journal of the Korean Society for Aeronautical and Space Sciences* | KSAS |
-| 2025 | Planning Committee — K-Startup Rocket Demonstration Support Center | Jeonnam Technopark |
-| 2016 – | Editorial Board Member, *Mechanical Journal* | Korean Society of Mechanical Engineers (KSME) |
-
----
-
-## Outreach & Mentoring
-
-| Year | Activity |
-|------|----------|
-| 2025 – | Official Ambassador, Science Cafe QuA (Garage.M) – Public Science Culture Outreach |
-| 2025–2026 | Guest Lecturer, "Career Odyssey" program – Sejong University |
-| 2024 | Science mentor, Daejeon Gifted Festival "My Scientist" program |
-| 2023 | Guest Lecture, Bugil Girls' High School – *"Fly Me to the Moon"* |
+→ [See Activities page](/activities/) for full details on awards, committee & professional service, editorial roles, invited talks, and outreach.
