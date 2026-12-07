@@ -25,14 +25,13 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
+        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | PI | 2021.05 – 2025.12 | KASA |
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | Participant (Lead: Inha Univ.) | 2025 – 2026 | KASA |
         | Lunar Exploration Phase 2 — Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 | Participant | 2025.03 – 2026.02 | KASA |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | PI | 2024.10 – 2025.07 | KASA |
-        | In-Orbit Demonstration of Propulsion System Technology<br>추진시스템 기술의 궤도상 실증 | Participant | 2026.01 – 2026.02 | Hanwha Aerospace |
         | Monopropellant Thruster Development for KOMPSAT-7A<br>다목적실용위성 7A호 단일추진제 추력기 개발 | Participant | 2021.10 – 2023.02 | KASA |
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선 30N급 추력기 개발 및 추진시스템 개발 | Participant | 2016.01 – 2022.12 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (Engineering Model & Flight Model)<br>다목적실용위성 7호 추진계 엔지니어링모델·비행모델 | Participant | 2018.02 – 2020.02 | KARI |
-        | KOMPSAT-6 Propulsion Subsystem (Engineering Model)<br>다목적실용위성 6호 추진계 엔지니어링모델 | Participant | 2017.03 – 2020.12 | KARI |
 
         ### Hanwha Co., Defense Division (2013–2017)
 
