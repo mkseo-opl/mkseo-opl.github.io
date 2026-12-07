@@ -29,7 +29,7 @@ sections:
         | Monopropellant Thruster Development for KOMPSAT-7A<br>다목적실용위성 7A호 단일추진제 추력기 개발 | Participant | 2021.10 – 2023.02 | KASA |
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선 30N급 추력기 개발 및 추진시스템 개발 | Participant | 2016.01 – 2022.12 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (Engineering Model & Flight Model)<br>다목적실용위성 7호 추진계 엔지니어링모델·비행모델 | Participant | 2018.02 – 2020.02 | KARI |
-        | KOMPSAT-7 Propulsion Subsystem (Flight Model) Development<br>다목적실용위성 7호 추진시스템 비행모델 개발 | Participant | 2020.03 – 2022.12 | KARI |
+        | KOMPSAT-7 Propulsion Subsystem (Flight Model) Development<br>다목적실용위성 7호 추진시스템 비행모델 개발 | Participant | 2017.07 – 2020.02 | KARI |
 
         ### Hanwha Co., Defense Division (2013–2017)
 
