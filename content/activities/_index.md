@@ -15,7 +15,7 @@ sections:
         | 2026.10.26 | Past, Present, and Future of Korean Space Propulsion — and the Lunar Lander<br>대한민국 우주추진의 과거/현재/미래, 그리고 달착륙선 | SpaceRadar (주최: 박시수 대표) |
         | 2026.03.10 | The Future of Korea's Space Market and Career Prospects<br>대한민국 우주시장의 미래와 취업 전망 | Sejong University — Career Odyssey Program (Daeyang Humanity College)<br>세종대학교 진로오딧세이 (대양휴머니티칼리지) |
         | 2025.10.14 | Hanwha Aerospace Introduction and Propulsion Systems for Space Exploration<br>한화에어로스페이스 소개 및 우주탐사용 추진시스템 | Sejong University (hosted by Prof. Kyunho Lee)<br>세종대학교 (이균호 교수 초청) |
-        | 2023.10.13 | FMK 2023 Conference — Invited Presentation <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#f4a700;color:#fff;margin-left:6px">🏆 Best Speaker</span><br>FMK 2023 Conference 발표 (참가자 선정 최우수 발표자) | Flowmaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
+        | 2023.10.13 | Fluid Flow Analysis of Propulsion System Pipelines for Low Earth Orbit Satellites (FMK 2023 Conference) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#f4a700;color:#fff;margin-left:6px">🏆 Best Speaker</span><br>저궤도 위성 추진시스템 배관 유동해석 (참가자 선정 최우수 발표자) | Flowmaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
 
         ---
 
