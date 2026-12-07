@@ -9,6 +9,7 @@ tags:
   - 연구과제
   - K-BIC
 image:
+  filename: KBIC.png
   caption: ''
   focal_point: Center
   preview_only: false
