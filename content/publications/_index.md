@@ -9,6 +9,14 @@ sections:
       text: |
         ### International
 
+        **2026**
+
+        - M. Seo, "Safety and Regulatory Evidence Requirements for Green-Propellant Assessment of Hydrogen Peroxide-Based Bipropellants," *Journal of Propulsion and Energy (JPE)*, Vol. 6, Issue 2, 2026.
+
+          URL: [https://www.jpne.org/](https://www.jpne.org/)
+
+        ---
+
         **2024**
 
         - M. Seo, D. Joo, C. Kim, H. Lim, H. Kim, C. Lee, C. Kim, "Ignition and combustion characteristics of a triglyme/hydrazine hypergolic propellant combination," *Combustion and Flame*, Vol. 268, 113719, 2024.
