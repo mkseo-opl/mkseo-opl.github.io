@@ -32,7 +32,7 @@ sections:
             <span style="font-size:0.85em;">
               Undergraduate Researcher, Department of Mechanical Engineering<br>
               📧 <a href="mailto:chaejeonglim2547@gmail.com">chaejeonglim2547@gmail.com</a><br>
-              🔬 Space Propulsion | 우주추진 · AI
+              🔬 Spacecraft Systems · AI | 우주시스템 · 인공지능
             </span>
           </div>
         </div>
