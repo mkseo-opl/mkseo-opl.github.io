@@ -23,7 +23,7 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
-        | An Exploratory Study on the Development of the Orbit Transfer Vehicle for Mars Exploration<br>화성탐사를 위한 궤도수송선 개발 기획연구 | Participant (Lead: KAIST) | 2026.02 – 2026 | KAIST |
+        | An Exploratory Study on the Development of the Orbit Transfer Vehicle for Mars Exploration<br>화성탐사를 위한 궤도수송선 개발 기획연구 | Participant (Lead: KAIST) | 2026.02 – 2026 | KASA |
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | Participant (Lead: Inha Univ.) | 2025 – 2026 | KASA |
         | Lunar Exploration Phase 2 — Preliminary Research on Propulsion System for Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 추진시스템 선행연구 | Participant | 2025.01 – 2025.05 | KARI |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | PI | 2024.10 – 2025.07 | KASA |
