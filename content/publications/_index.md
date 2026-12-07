@@ -67,7 +67,7 @@ sections:
         - 서민교, "뉴스페이스 시대 상용 및 국산 반도체의 우주방사선 신뢰성 평가와 국내 시험·검증 체계의 발전 방향," *한국항공우주학회 추계학술대회*, 2026.
 
         - M. Seo, "Analysis of the Current Regulatory Framework and Policy Recommendations for MMH/NTO Ground Hot-Fire Test Facilities for Space Propulsion Systems - Focusing on the Development of Lunar Lander and Orbital Transfer Vehicle Propulsion Systems -," *KSAS Fall Conference*, 2026.
-        - 서민교, "우주추진시스템용 MMH/NTO 지상연소시험 설비의 인허가 체계 분석 및 정책 개선방안 - 달 착륙선 및 궤도수송선 추진시스템 개발을 중심으로 -," *한국항공우주학회 추계학술대회*, 2026.
+        - 서민교, "우주추진시스템용 MMH/NTO 지상연소시험 설비의 인허가 체계 분석 및 정책 개선방안 - 달 착륙선 및 궤도수송선 추진시스템 개발을 중심으로 -," *한국항공우주학회 추계학술대회*, 2026. <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#d4a000;color:#fff;margin-left:6px">🏆 KASA Special Award</span>
 
         - M. Seo, J. Baek, "Regulatory Unit Mismatch and Policy Measures for Safety-Driven Process Change in Propellant Handling Operations for the Space Industry," *KSAS Fall Conference*, 2026.
         - 서민교, 백재호, "우주발사체 추진제 취급공정에서 안전 목적의 공정변경을 가로막는 제도적 관리단위 불일치와 개선 방안," *한국항공우주학회 추계학술대회*, 2026.
