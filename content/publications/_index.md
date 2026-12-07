@@ -13,7 +13,7 @@ sections:
 
         - M. Seo, D. Joo, C. Kim, H. Lim, H. Kim, C. Lee, C. Kim, "Ignition and combustion characteristics of a triglyme/hydrazine hypergolic propellant combination," *Combustion and Flame*, Vol. 268, 113719, 2024.
 
-          DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719) | SCIE
+          DOI: [10.1016/j.combustflame.2024.113719](https://doi.org/10.1016/j.combustflame.2024.113719) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#1a73e8;color:#fff;margin-left:6px">SCIE</span>
 
         ---
 
@@ -24,24 +24,24 @@ sections:
         - J. Ko, M. Seo, K. Lee, K. Baek, S. Cho, "1-Way Fluid-Structure Interaction Analysis of Side Jet Thruster Shutter," *Transactions of the KSME A*, Vol. 38, No. 12, pp. 1359–1365, 2014.
         - 고준복, 서민교, 이경호, 백기봉, 조승환, "측추력기 Shutter의 단방향 유체-구조 연성해석에 관한 연구," *대한기계학회논문집 A*, Vol. 38, No. 12, pp. 1359–1365, 2014.
 
-          DOI: [10.3795/KSME-A.2014.38.12.1359](https://doi.org/10.3795/KSME-A.2014.38.12.1359) | KCI Scopus
+          DOI: [10.3795/KSME-A.2014.38.12.1359](https://doi.org/10.3795/KSME-A.2014.38.12.1359) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#34a853;color:#fff;margin-left:6px">KCI</span><span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#ff6d00;color:#fff;margin-left:6px">Scopus</span>
 
         **2013**
 
         - M. K. Seo, D. H. Kim, C. W. Seo, S. Y. Lee, S. P. Jang, J. Koo, "Experimental Study of Pressure Drop in Compressible Fluid through Porous Media," *Transactions of the KSME B*, Vol. 37, No. 8, pp. 759–765, 2013.
         - 서민교, 김도헌, 서찬우, 이승윤, 장석필, 구자예, "다공성재를 통과하는 압축성 유체의 압력강하에 관한 실험적 연구," *대한기계학회논문집 B*, Vol. 37, No. 8, pp. 759–765, 2013.
 
-          DOI: [10.3795/KSME-B.2013.37.8.759](https://doi.org/10.3795/KSME-B.2013.37.8.759) | KCI Scopus
+          DOI: [10.3795/KSME-B.2013.37.8.759](https://doi.org/10.3795/KSME-B.2013.37.8.759) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#34a853;color:#fff;margin-left:6px">KCI</span><span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#ff6d00;color:#fff;margin-left:6px">Scopus</span>
 
         **2012**
 
         - D. Kim, M. Seo, I. Lee, J. Koo, "Effect of Weber Number and Momentum Flux Ratio on Macroscopic Characteristics of Spray from a Coaxial Porous Injector," *Journal of the Korean Society of Propulsion Engineers*, Vol. 16, No. 5, pp. 1–9, 2012.
-        - 김도헌, 서민교, 이인철, 구자예, "웨버수와 운동량유속비가 동축형 다공성재 분사기 분무의 거시적 특성에 미치는 영향," *한국추진공학회지*, Vol. 16, No. 5, pp. 1–9, 2012.
+        - 김도헌, 서민교, 이인철, 구자예, "웨버수와 운동량유속비가 동축형 다공성재 분사기 분무의 거시적 특성에 미치는 영향," *한국추진공학회지*, Vol. 16, No. 5, pp. 1–9, 2012. <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#34a853;color:#fff;margin-left:6px">KCI</span>
 
         **2011**
 
         - M. Son, M. K. Seo, J. Koo, W. K. Cho, W. S. Seol, "Preliminary Design Plan for Determining Combustor Configuration of Regenerative-cooled Liquid Rocket Engine," *Journal of the Korean Society of Propulsion Engineers*, Vol. 15, No. 1, pp. 83–89, 2011.
-        - 손민, 서민교, 구자예, 조원국, 설우석, "재생냉각식 액체로켓엔진의 연소기 형상 결정을 위한 예비 설계 방안," *한국추진공학회지*, Vol. 15, No. 1, pp. 83–89, 2011.
+        - 손민, 서민교, 구자예, 조원국, 설우석, "재생냉각식 액체로켓엔진의 연소기 형상 결정을 위한 예비 설계 방안," *한국추진공학회지*, Vol. 15, No. 1, pp. 83–89, 2011. <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#34a853;color:#fff;margin-left:6px">KCI</span>
 
   - block: markdown
     id: conference
