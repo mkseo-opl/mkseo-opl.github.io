@@ -14,6 +14,7 @@ sections:
         | 2026.11.20 | Lessons Learned from Space Propulsion System Development: A Practitioner’s Perspective<br>우주추진시스템 분야 경험 및 교훈 | Korea Aerospace Research Institute (KARI) |
         | 2026.10.26 | Past, Present, and Future of Korean Space Propulsion — and the Lunar Lander<br>대한민국 우주추진의 과거/현재/미래, 그리고 달착륙선 | SpaceRadar (주최: 박시수 대표) |
         | 2026.03.10 | The Future of Korea's Space Market and Career Prospects<br>대한민국 우주시장의 미래와 취업 전망 | Sejong University — Career Odyssey Program (Daeyang Humanity College)<br>세종대학교 진로오딧세이 (대양휴머니티칼리지) |
+        | 2025.10.14 | Space Propulsion Engineer — Fly me to the moon, 다음 출장지는 달!<br>2025 세종대학교 진로오딧세이 (진로 특강) | Sejong University, Daeyang AI Center B107<br>세종대학교 대양AI센터 B107호 |
         | 2025.10.14 | Hanwha Aerospace Introduction and Propulsion Systems for Space Exploration<br>한화에어로스페이스 소개 및 우주탐사용 추진시스템 | Sejong University (hosted by Prof. Kyunho Lee)<br>세종대학교 (이균호 교수 초청) |
         | 2023.10.13 | Fluid Flow Analysis of Propulsion System Pipelines for Low Earth Orbit Satellites (FMK 2023 Conference) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#f4a700;color:#fff;margin-left:6px">🏆 Best Speaker</span><br>저궤도 위성 추진시스템 배관 유동해석 (참가자 선정 최우수 발표자) | Flowmaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
         | 2023.09.14 | Current Status of Domestic Development of Storable Bipropellant Thrusters<br>저장성 이원추진제 추력기 국내 개발현황 | 2023 Propulsion Division Autumn Workshop (KSAS & KSPE)<br>2023년도 추진부문 추계 워크샵 (한국항공우주학회, 한국추진공학회) |
