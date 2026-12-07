@@ -37,6 +37,7 @@ sections:
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
         | Development of Side-Jet Thrusters for M-SAM Block II (Cheongung-II) Terminal-Phase Interception<br>천궁2(M-SAM Block II) 종말유도용 측추력기 개발 | Participant | 2014.01 – 2017.12 | Defense |
+        | Development of High-Response Solenoid Valve for Solid Launch Vehicle Upper Stage (Classified, Defense)<br>고체발사체 상단용 고응답 솔레노이드 밸브 개발 (방산, 비공개) | Participant | 2015 – 2022 | Hanwha Defense |
 
         ### Korea Aerospace University, Graduate Research (2009–2013)
 
