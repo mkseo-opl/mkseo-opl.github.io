@@ -76,6 +76,7 @@ sections:
         |------|---------|
         | 2025 – | Official Ambassador, Science Café QuA (Garage.M) — Public Science Culture Outreach<br>과학카페 QuA (Garage.M) 공식 홍보대사 — 과학문화 대중 소통 |
         | 2024 | Science Mentor, Daejeon Gifted Festival "My Scientist" Program<br>대전 영재축전 "나의 과학자" 과학멘토 |
-        | 2023 | Guest Lecture, Bugil Girls' High School — "Fly Me to the Moon"<br>부길여자고등학교 초청 특강 — "Fly Me to the Moon" |
+        | 2023.05.04 | Guest Lecturer (Corporate Expert), "Dream up!" Career Experience Program — Hanwha Employee Lecture Series<br>북일여자고등학교 'Dream up!' 진로연계 체험 프로그램 한화 임직원 특강 강사 위촉 (한화에어로스페이스 PGM사업부) |
+        | 2022.10.11 | Guest Lecturer, Bugil High School Founding Philosophy Practice Program (제2022-07호)<br>북일고등학교 2022학년도 건학이념 실천 프로그램 강사 위촉 (한화/방산) |
 
 ---
