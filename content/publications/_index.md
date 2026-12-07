@@ -62,6 +62,16 @@ sections:
 
         ### Domestic
 
+        **2025**
+
+        - B. Kim, K. Jung, M. Seo, J. Son, D. Lee, Y. Lee, J. Kim, H. Moon, "Selection of Low-toxicity Hypergolic Propellants Based on Comprehensive Toxicity Evaluation," *KSPE Fall Conference*, KSPE 2025-2243, 2025.
+
+          김범진, 정광수, 서민교, 손중훈, 이동근, 이예찬, 김정원, 문희장, "종합적 독성평가에 따른 저독성 접촉점화 추진제 선정," *한국추진공학회 추계학술대회*, KSPE 2025-2243, 2025.
+
+        - B.-J. Kim, M.-K. Seo, D.-G. Lee, Y.-C. Lee, J.-W. Kim, H.-J. Moon, "Toxicity Classification and Theoretical Performance Evaluation of Hypergolic Fuel Candidates," *KSAS Space Conference (The Korean Society for Aeronautical and Space Sciences)*, 2025.
+
+          김범진, 서민교, 이동근, 이예찬, 김정원, 문희장, "접촉점화 연료 후보군에 대한 독성 분류 및 이론 성능 비교," *한국항공우주학회 우주학술대회 (KSAS Space Conference)*, 2025.
+
         **2026**
 
         - M. Seo, "Commercialization Trends in Ionic Liquid-Based Green Hypergolic Propellants: ISPTech HIP_11 Case," *KSPE Fall Conference*, KSPE 2026-2374, 2026.
@@ -124,9 +134,9 @@ sections:
 
           서민교, 주동현, 이창배, 김홍덕, 김창균, "저장성 이원추진제 추력기 개발현황 Part 2: 추력기 연소시험장 구축," *한국항공우주학회 추계학술대회*, 2021.
 
-        - M. Seo, et al., "Development Status of Storable Bipropellant Thruster Part 1: Manufacturing and Assembly," *KSAS Fall Conference*, 2021.
+        - J.-K. Ok, M. K. Seo, J. W. Lee, K. B. Baek, J. W. Chae, S. H. Kim, J. H. Kim, "Development Status of Storable Bipropellant Thruster Part 1: Manufacturing / Assembly and Test," *KSAS Fall Conference (The Korean Society for Aeronautical and Space Sciences)*, 2021.
 
-          서민교 외, "저장성 이원추진제 추력기 개발 현황 Part 1: 제작 및 조립," *한국항공우주학회 추계학술대회*, 2021.
+          옥진규, 서민교, 이재원, 백기봉, 채종원, 김선훈, 김정훈, "저장성 이원추진제 추력기 개발현황 Part 1: 제작 및 조립," *한국항공우주학회 추계학술대회*, 2021.
 
         **2020**
 
