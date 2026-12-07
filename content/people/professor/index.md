@@ -40,15 +40,16 @@ Kyungil University, Gyeongsan, South Korea
 
 | Period | Project | Sponsor |
 |--------|---------|---------|
-| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing | KASA |
-| 2025 | Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program | KARI |
-| 2021 – 2025 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (10 N) <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
-| 2022 – 2023 | 425 Program SAR satellite propulsion system | ADD |
-| 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
-| 2018 – 2021 | KPLO (Korea Pathfinder Lunar Orbiter) / Danuri lunar orbiter propulsion system <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
-| 2020 – 2022 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A) | KARI |
-| 2015 – 2022 | High-response solenoid valve development (classified, defense) | ADD |
-| 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster | ADD |
+| 2025 Jul – 2026 Feb | 2025 Space Challenge Program (Mars EDL): Development of core EDL technologies for Mars exploration — entry, descent & landing<br>2025 우주도전 프로그램 (화성 EDL): 화성탐사 진입·감속·착륙 핵심기술 개발 | KASA |
+| 2025.01 – 2025.05 | Preliminary study on propulsion system for Phase 2 Lunar Exploration (Lunar Lander) Program<br>달 탐사 2단계(달착륙선 개발) 사업 추진시스템 선행연구 | KARI |
+| 2021 – 2025 | Fabrication, assembly & test of MMH/NTO storable bipropellant thruster (10 N)<br>저장성 MMH/NTO 이원추진제 추력기(10 N) 제작·조립·시험 <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
+| 2022 – 2023 | 425 Program SAR satellite propulsion system<br>425사업 SAR 위성 추진시스템 | ADD |
+| 2020 – 2023 | Vacuum hot-firing of 5 N monopropellant thrusters (CAS500-3/4/5, KOMPSAT-7A)<br>5 N 단일추진제 추력기 진공 열점화 시험 (CAS500-3/4/5, KOMPSAT-7A) | KARI |
+| 2018 – 2021 | KPLO (Korea Pathfinder Lunar Orbiter) / Danuri lunar orbiter propulsion system<br>달 탐사 궤도선(다누리) 추진시스템 <span style="background:#1a73e8;color:#fff;padding:1px 7px;border-radius:3px;font-size:0.72em;font-weight:700;vertical-align:middle;margin-left:6px;">1st in Korea</span> | KARI |
+| 2015 – 2022 | High-response solenoid valve development (classified, defense)<br>고응답 솔레노이드 밸브 개발 (방산, 비공개) | ADD |
+| 2013 – 2017 | M-SAM Block II terminal-phase side-jet thruster<br>천궁-II (M-SAM Block II) 종말유도용 측추력기 개발 | ADD |
+
+→ [Full project list](/projects/)
 
 ### International Cooperation
 
