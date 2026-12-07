@@ -24,11 +24,12 @@ sections:
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | Participant (Lead: Inha Univ.) | 2025 – 2026 | KASA |
-        | Lunar Exploration Phase 2 — Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 | Participant | 2025.03 – 2026.02 | KASA |
+        | Lunar Exploration Phase 2 — Preliminary Research on Propulsion System for Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 추진시스템 선행연구 | Participant | 2025.01 – 2025.05 | KARI |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | PI | 2024.10 – 2025.07 | KASA |
         | Monopropellant Thruster Development for KOMPSAT-7A<br>다목적실용위성 7A호 단일추진제 추력기 개발 | Participant | 2021.10 – 2023.02 | KASA |
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선 30N급 추력기 개발 및 추진시스템 개발 | Participant | 2016.01 – 2022.12 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (Engineering Model & Flight Model)<br>다목적실용위성 7호 추진계 엔지니어링모델·비행모델 | Participant | 2018.02 – 2020.02 | KARI |
+        | KOMPSAT-7 Propulsion Subsystem (Flight Model) Development<br>다목적실용위성 7호 추진시스템 비행모델 개발 | Participant | 2020.03 – 2022.12 | KARI |
 
         ### Hanwha Co., Defense Division (2013–2017)
 
@@ -51,7 +52,7 @@ sections:
         | Project | Funding Agency | Period |
         |---------|---------------|--------|
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | KASA · 우주항공청 | 2024.10 – 2025.07 |
-        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | KASA · 우주항공청 | 2021.05 – 2025.12 |
+        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | Participant (Lead: SNU) | 2021.05 – 2025.12 | KASA |
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | KASA · 우주항공청 | 2025.07 – 2025.12 |
         | Development of Liquid Rocket Engine Combustion Chamber, Gas Generator, and Igniter Module<br>액체로켓엔진 연소기/가스발생기/시동기 모듈 개발 | KARI · 한국항공우주연구원 | 2009.12 – 2012.11 |
         | Atomization Enhancement and Mixing Efficiency of High-Speed/High-Flow Injectors for Liquid Rockets Using Porous Media<br>다공성재를 이용한 액체로켓용 고속/대유량 인젝터의 미립화 향상 및 혼합효율 연구 | NRF · 한국연구재단 | 2011.05 – 2013.01 |
