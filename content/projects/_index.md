@@ -45,14 +45,3 @@ sections:
 
         ---
 
-        ## 🏛️ Government-Funded Research
-        정부 연구과제
-
-        | Project | Funding Agency | Period |
-        |---------|---------------|--------|
-        | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | KASA · 우주항공청 | 2024.10 – 2025.07 |
-        | Manufacturing, Assembly and Testing of Storable Bipropellant Thruster<br>저장성 이원추진제 추력기 제작/조립 및 시험 | Participant (Lead: SNU) | 2021.05 – 2025.12 | KASA |
-        | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | KASA · 우주항공청 | 2025.07 – 2025.12 |
-        | Development of Liquid Rocket Engine Combustion Chamber, Gas Generator, and Igniter Module<br>액체로켓엔진 연소기/가스발생기/시동기 모듈 개발 | KARI · 한국항공우주연구원 | 2009.12 – 2012.11 |
-        | Atomization Enhancement and Mixing Efficiency of High-Speed/High-Flow Injectors for Liquid Rockets Using Porous Media<br>다공성재를 이용한 액체로켓용 고속/대유량 인젝터의 미립화 향상 및 혼합효율 연구 | NRF · 한국연구재단 | 2011.05 – 2013.01 |
----
