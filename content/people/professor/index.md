@@ -101,6 +101,7 @@ Kyungil University, Gyeongsan, South Korea
 
 | Year | Activity |
 |------|----------|
+| 2025 – | Official Ambassador, Science Cafe QuA (Garage.M) – Public Science Culture Outreach |
 | 2025–2026 | Guest Lecturer, "Career Odyssey" program – Sejong University |
 | 2024 | Science mentor, Daejeon Gifted Festival "My Scientist" program |
 | 2023 | Guest Lecture, Bugil Girls' High School – *"Fly Me to the Moon"* |
