@@ -100,9 +100,9 @@ sections:
 
         **2024**
 
-        - H. B. Im, M. Seo, C. K. Kim, D. H. Joo, C. B. Lee, C. K. Kim, "Evaluation of Hypergolic Performance in Triglyme-based Fuel and Hydrogen Peroxide Oxidizer," *KSPE Fall Conference*, KSPE 2024-2135, 2024.
+        - M. Seo, S. Kwon, "Evaluation of Ignition Performance of Triglyme/Hydrogen Peroxide Eco-friendly Propellant Combination," *KSPE Fall Conference*, KSPE 2024-2064, 2024.
 
-          임하빈, 서민교, 김창기, 주동현, 이창배, 김창균, "Triglyme/과산화수소 조합 친환경 추진제의 접촉점화 성능 평가," *한국추진공학회 추계학술대회*, KSPE 2024-2135, 2024.
+          서민교, 권세진, "Triglyme/과산화수소 조합 친환경 추진제의 접촉점화 성능 평가," *한국추진공학회 추계학술대회*, KSPE 2024-2064, 2024.
 
         - C. K. Kim, M. Seo, D. H. Joo, H. B. Im, C. B. Lee, C. K. Kim, "Development of 10N Class Storable Bipropellant Thruster: Hot Firing Test Facility Development," *KSPE Fall Conference*, KSPE 2024-2131, 2024.
 
