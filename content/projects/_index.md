@@ -26,6 +26,7 @@ sections:
         | An Exploratory Study on the Development of the Orbit Transfer Vehicle for Mars Exploration<br>화성탐사를 위한 궤도수송선 개발 기획연구 | Participant (Lead: KAIST) | 2026.02 – 2026 | KASA |
         | Key Technologies for Mars Atmospheric Entry, Descent and Landing<br>화성탐사를 위한 화성대기 진입-감속-착륙 핵심 기술 설계 및 시연 | Participant (Lead: Inha Univ.) | 2025 – 2026 | KASA |
         | Lunar Exploration Phase 2 — Preliminary Research on Propulsion System for Lunar Lander Development<br>달 탐사 2단계(달착륙선 개발) 사업 추진시스템 선행연구 | Participant | 2025.01 – 2025.05 | KARI |
+        | Development and Assembly/Testing of Propulsion Subsystem Components for the Korea Pathfinder Lunar Lander (KPLL)<br>달 착륙선 추진시스템 구성품 개발 및 조립/시험 | Participant (Lead: KAIST) | 2025.12 – 2026.02 | KARI |
         | Planning Study on Space Transportation Vehicle for In-Orbit Mission Extension<br>궤도 내 임무 확장을 위한 우주수송선 기획연구 | Participant (Lead: Seoul National Univ.) | 2024.10 – 2025.07 | KASA |
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선 30N급 추력기 개발 및 추진시스템 개발 | Participant | 2018.01 – 2021.12 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (Flight Model) Development<br>다목적실용위성 7호 추진시스템 비행모델 개발 | Participant | 2017.07 – 2021.10 | KARI |
