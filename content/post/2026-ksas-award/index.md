@@ -9,7 +9,7 @@ tags:
   - 수상
   - 학회
 image:
-  filename: award.png
+  filename: award.jpg
   caption: 'Minister of Space and Aeronautics Special Award'
   focal_point: Center
   preview_only: false
