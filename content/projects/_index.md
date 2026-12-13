@@ -13,13 +13,13 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
-        | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations<br>NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토 | PI | 2026.03 – 2026.12 | KIU |
         | Development of a Mobile Conveyor-Tank System for Pulsed Electric Field (PEF) Field Demonstration, Equipped with an Automatic Defect Recognition and Ejector<br>불량 자동인식 및 이젝터를 탑재한 이동형 펄스전기장처리기 실증용 컨베이어 수조 시스템 개발 | PI | 2026.08 – 2026.12 | KIU |
+        | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations<br>NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토 | PI | 2026.03 – 2026.12 | KIU |
         ---
 
         ## Previous
 
-        ### Hanwha Aerospace, Space Division (2017–2026)
+        ### Hanwha Aerospace, Space Division (2017 – 2026)
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
@@ -34,7 +34,7 @@ sections:
         | Development of 30 N-class Thruster and Propulsion System for KPLO / Danuri<br>시험용 달 탐사 궤도선(다누리) 30 N급 추력기 및 추진시스템 개발 | Participant (propulsion system detailed design; PCA co-design with ArianeGroup) | 2018.03 – 2021.06 | KARI |
         | KOMPSAT-7 Propulsion Subsystem (EM & FM), blow-down hydrazine<br>다목적실용위성 7호 추진계 엔지니어링모델·비행모델 | Participant (detailed design, manufacturing, testing; overseas component procurement; PSR 2018) | 2017.07 – 2021.10 | KARI |
 
-        ### Hanwha Co., Defense Division (2013–2017)
+        ### Hanwha Co., Defense Division (2013 – 2017)
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
@@ -42,7 +42,7 @@ sections:
         | Development of Side-Jet Thrusters for M-SAM Block II (Cheongung-II) Terminal-Phase Interception<br>천궁2(M-SAM Block II) 종말유도용 측추력기 개발 | Participant | 2014.01 – 2017.12 | ADD |
         | Development of Active Flow Control System<br>능동유동제어 시스템 과제 | Participant | 2013.01 – 2014.01 | ADD |
 
-        ### Korea Aerospace University, Graduate Research (2009–2013)
+        ### Korea Aerospace University, Graduate Research (2009 – 2013)
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
