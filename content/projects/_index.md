@@ -38,16 +38,16 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
+        | Development of High-Response Solenoid Valve for Solid Launch Vehicle Upper Stage (Classified, Defense)<br>고체발사체 상단용 고응답 솔레노이드 밸브 개발 (방산, 비공개) | Participant | 2015 – 2022 | ADD |
         | Development of Side-Jet Thrusters for M-SAM Block II (Cheongung-II) Terminal-Phase Interception<br>천궁2(M-SAM Block II) 종말유도용 측추력기 개발 | Participant | 2014.01 – 2017.12 | ADD |
         | Development of Active Flow Control System<br>능동유동제어 시스템 과제 | Participant | 2013.01 – 2014.01 | ADD |
-        | Development of High-Response Solenoid Valve for Solid Launch Vehicle Upper Stage (Classified, Defense)<br>고체발사체 상단용 고응답 솔레노이드 밸브 개발 (방산, 비공개) | Participant | 2015 – 2022 | ADD |
 
         ### Korea Aerospace University, Graduate Research (2009–2013)
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
-        | Development of Liquid Rocket Engine Combustion Chamber, Gas Generator, and Igniter Module<br>액체로켓엔진 연소기/가스발생기/시동기 모듈 개발 | Participant | 2009.12 – 2012.11 | KARI |
         | Atomization Enhancement and Mixing Efficiency of High-Speed/High-Flow Injectors for Liquid Rockets Using Porous Media<br>다공성재를 이용한 액체로켓용 고속/대유량 인젝터의 미립화 향상 및 혼합효율 연구 | Participant | 2011.05 – 2013.01 | NRF |
+        | Development of Liquid Rocket Engine Combustion Chamber, Gas Generator, and Igniter Module<br>액체로켓엔진 연소기/가스발생기/시동기 모듈 개발 | Participant | 2009.12 – 2012.11 | KARI |
 
         ---
 
