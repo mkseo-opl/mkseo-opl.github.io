@@ -11,7 +11,7 @@ sections:
 
         **2026**
 
-        - M. Seo, "Safety and Regulatory Evidence Requirements for Green-Propellant Assessment of Hydrogen Peroxide-Based Bipropellants," *Journal of Propulsion and Energy (JPE)*, Vol. 6, Issue 2, 2026.
+        - M. Seo, "Safety and Regulatory Evidence Requirements for Green-Propellant Assessment of Hydrogen Peroxide-Based Bipropellants," *Journal of Propulsion and Energy (JPE)*, Vol. 6, No. 2, November 2026.
 
           URL: [https://www.jpne.org/](https://www.jpne.org/)
 
