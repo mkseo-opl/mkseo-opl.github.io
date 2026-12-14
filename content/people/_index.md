@@ -12,7 +12,8 @@ sections:
         **Minkyo Seo (서민교)**  
         Assistant Professor, Department of Mechanical Engineering  
         Kyungil University (경일대학교)  
-        📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr)  
+        📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr) · [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)  
+        📄 [CV (PDF)](/uploads/CV_Minkyo_Seo.pdf)  
         [→ Full Profile](/people/professor/)
   - block: markdown
     id: graduate
