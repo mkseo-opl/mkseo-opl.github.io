@@ -70,6 +70,24 @@ sections:
 
         ### Domestic
 
+        **2026**
+
+        - M. Seo, "Commercialization Trends in Ionic Liquid-Based Green Hypergolic Propellants: ISPTech HIP_11 Case," *KSPE Fall Conference*, KSPE 2026-2374, 2026.
+
+          서민교, "ISPTech HIP_11 사례로 본 이온성 액체 기반 친환경 접촉점화 추진제 상용화 동향," *한국추진공학회 추계학술대회*, KSPE 2026-2374, 2026.
+
+        - M. Seo, "Analysis of the Current Regulatory Framework and Policy Recommendations for MMH/NTO Ground Hot-Fire Test Facilities for Space Propulsion Systems - Focusing on the Development of Lunar Lander and Orbital Transfer Vehicle Propulsion Systems -," *KSAS Fall Conference*, 2026.
+
+          서민교, "우주추진시스템용 MMH/NTO 지상연소시험 설비의 인허가 체계 분석 및 정책 개선방안 - 달 착륙선 및 궤도수송선 추진시스템 개발을 중심으로 -," *한국항공우주학회 추계학술대회*, 2026. <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#d4a000;color:#fff;margin-left:6px">🏆 KASA Special Award</span>
+
+        - M. Seo, "Radiation Reliability Assessment of Commercial and Korean-Developed Semiconductors in the New Space Era: Toward an Integrated Testing and Verification Framework in Korea," *KSAS Fall Conference*, 2026.
+
+          서민교, "뉴스페이스 시대 상용 및 국산 반도체의 우주방사선 신뢰성 평가와 국내 시험·검증 체계의 발전 방향," *한국항공우주학회 추계학술대회*, 2026.
+
+        - M. Seo, J. Baek, "Regulatory Unit Mismatch and Policy Measures for Safety-Driven Process Change in Propellant Handling Operations for the Space Industry," *KSAS Fall Conference*, 2026.
+
+          서민교, 백재호, "우주발사체 추진제 취급공정에서 안전 목적의 공정변경을 가로막는 제도적 관리단위 불일치와 개선 방안," *한국항공우주학회 추계학술대회*, 2026.
+
         **2025**
 
         - B. Kim, K. Jung, M. Seo, J. Son, D. Lee, Y. Lee, J. Kim, H. Moon, "Selection of Low-toxicity Hypergolic Propellants Based on Comprehensive Toxicity Evaluation," *KSPE Fall Conference*, KSPE 2025-2243, 2025.
@@ -79,26 +97,6 @@ sections:
         - B.-J. Kim, M.-K. Seo, D.-G. Lee, Y.-C. Lee, J.-W. Kim, H.-J. Moon, "Toxicity Classification and Theoretical Performance Evaluation of Hypergolic Fuel Candidates," *KSAS Space Conference (The Korean Society for Aeronautical and Space Sciences)*, 2025.
 
           김범진, 서민교, 이동근, 이예찬, 김정원, 문희장, "접촉점화 연료 후보군에 대한 독성 분류 및 이론 성능 비교," *한국항공우주학회 우주학술대회 (KSAS Space Conference)*, 2025.
-
-        **2026**
-
-        - M. Seo, "Commercialization Trends in Ionic Liquid-Based Green Hypergolic Propellants: ISPTech HIP_11 Case," *KSPE Fall Conference*, KSPE 2026-2374, 2026.
-
-          서민교, "ISPTech HIP_11 사례로 본 이온성 액체 기반 친환경 접촉점화 추진제 상용화 동향," *한국추진공학회 추계학술대회*, KSPE 2026-2374, 2026.
-
-        - M. Seo, "Radiation Reliability Assessment of Commercial and Korean-Developed Semiconductors in the New Space Era: Toward an Integrated Testing and Verification Framework in Korea," *KSAS Fall Conference*, 2026.
-
-          서민교, "뉴스페이스 시대 상용 및 국산 반도체의 우주방사선 신뢰성 평가와 국내 시험·검증 체계의 발전 방향," *한국항공우주학회 추계학술대회*, 2026.
-
-        - M. Seo, "Analysis of the Current Regulatory Framework and Policy Recommendations for MMH/NTO Ground Hot-Fire Test Facilities for Space Propulsion Systems - Focusing on the Development of Lunar Lander and Orbital Transfer Vehicle Propulsion Systems -," *KSAS Fall Conference*, 2026.
-
-          서민교, "우주추진시스템용 MMH/NTO 지상연소시험 설비의 인허가 체계 분석 및 정책 개선방안 - 달 착륙선 및 궤도수송선 추진시스템 개발을 중심으로 -," *한국항공우주학회 추계학술대회*, 2026. <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#d4a000;color:#fff;margin-left:6px">🏆 KASA Special Award</span>
-
-        - M. Seo, J. Baek, "Regulatory Unit Mismatch and Policy Measures for Safety-Driven Process Change in Propellant Handling Operations for the Space Industry," *KSAS Fall Conference*, 2026.
-
-          서민교, 백재호, "우주발사체 추진제 취급공정에서 안전 목적의 공정변경을 가로막는 제도적 관리단위 불일치와 개선 방안," *한국항공우주학회 추계학술대회*, 2026.
-
-        **2025**
 
         - M. Seo, "Development Trends and Mission Assessment of Orbital Transfer Vehicles," *KSAS Space Conference*, 2025.
 
