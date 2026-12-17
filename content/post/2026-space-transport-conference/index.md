@@ -9,7 +9,7 @@ tags:
   - 행사참석
   - 우주수송
 image:
-  filename: space-transport.png
+  filename: space-transport.jpg
   caption: 'First Korea Space Transport Conference, Daejeon'
   focal_point: Center
   preview_only: false
