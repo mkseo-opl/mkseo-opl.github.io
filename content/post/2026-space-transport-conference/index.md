@@ -28,7 +28,7 @@ Prof. Minkyo Seo attended the **First Korea Space Transport Conference**, held a
 | **Conference** | First Korea Space Transport Conference |
 | **Host** | Korea AeroSpace Administration (KASA) |
 | **Venue** | Daejeon Convention Center |
-| **Dates** | December 17–18, 2026 |
+| **Date** | December 17, 2026 |
 
 **Main topics:** strategies for expanding Korea's space-transport capabilities, private-sector launch-vehicle development and commercialization.
 
@@ -48,6 +48,6 @@ Prof. Minkyo Seo attended the **First Korea Space Transport Conference**, held a
 | **행사명** | 제1회 한국 우주수송 컨퍼런스 |
 | **주최** | 우주항공청 (KASA) |
 | **장소** | 대전컨벤션센터 |
-| **일시** | 2026년 12월 17일 ~ 18일 |
+| **일시** | 2026년 12월 17일 |
 
 **주요 주제:** 국내 우주수송 역량 확대 전략, 민간 발사체 개발 및 상용화.
