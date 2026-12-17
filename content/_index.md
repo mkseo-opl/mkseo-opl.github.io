@@ -7,7 +7,7 @@ sections:
       title: |
         Orbital Propulsion Lab.
       text: |
-        궤도추진연구실 | We develop next-generation orbital propulsion systems for space exploration and national defense - from conventional bipropellants to low-toxicity green alternatives.
+        Ignition since March 2026. We develop next-generation orbital propulsion systems for space exploration and national defense - from conventional bipropellants to low-toxicity green alternatives.
       cta:
         label: Research
         url: /research/
