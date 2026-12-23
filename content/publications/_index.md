@@ -27,6 +27,11 @@ sections:
 
         ### Domestic
 
+        **2027**
+
+        - M. Seo, "Effects of NO Concentration on Oxidizer Formulation Selection for a Lunar Lander MMH/NTO Propulsion System, with a Review of Korean Chemical Regulations," *Journal of the Korean Society for Aeronautical & Space Sciences (JKSAS)*, Vol. 55, No. 2, February 2027 (forthcoming).
+          서민교, "달착륙선 MMH/NTO 추진시스템의 MON 조성 선택을 위한 NO 농도 영향 분석 및 국내 화학물질 규제 검토," *한국항공우주학회지*, 제55권 제2호, 2027년 2월 (게재 예정). <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#34a853;color:#fff;margin-left:6px">KCI</span><span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#ff6d00;color:#fff;margin-left:6px">Scopus</span><span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#5e35b1;color:#fff;margin-left:6px">ESCI</span>
+
         **2014**
 
         - J. Ko, M. Seo, K. Lee, K. Baek, S. Cho, "1-Way Fluid-Structure Interaction Analysis of Side Jet Thruster Shutter," *Transactions of the KSME A*, Vol. 38, No. 12, pp. 1359–1365, 2014.
