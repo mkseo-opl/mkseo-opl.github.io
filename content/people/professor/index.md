@@ -32,9 +32,9 @@ Kyungil University, Gyeongsan, South Korea
 
 ## Research Interests
 
-- Satellite, OTV & in-space propulsion
+- Satellite, OTV, Lunar Lander & in-space propulsion
 - Low-toxicity hypergolic propellants (HTP-based)
-- Bipropellant combustion — MMH/NTO
+- Bipropellant Propulsion System & Thruster — MMH/NTO
 - Defense propulsion programs
 - Liquid rocket propulsion systems
 
