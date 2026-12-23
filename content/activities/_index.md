@@ -18,7 +18,7 @@ sections:
         | 2014 | Top Award in R&D — Hanwha Challenge Award (active flow control system)<br>한화 챌린지 대상 — R&D 부문 (능동유동제어 시스템) | Hanwha<br>한화 |
         | 2014 | Hanwha Paper Award (Grade 2) — Research contribution to company technology advancement<br>한화논문상 2등급 — 연구활동을 통한 회사 기술력 향상 기여 | Hanwha, Defense Division<br>㈜한화 방산부문 |
 
----
+        ---
 
         ## Invited Talks & Seminars {#talks}
 
@@ -34,7 +34,7 @@ sections:
         | 2023.10.13 | Fluid Flow Analysis of Propulsion System Pipelines for Low Earth Orbit Satellites (FMK 2023 Conference) <span style="display:inline-block;padding:1px 7px;border-radius:3px;font-size:0.75em;font-weight:600;background:#f4a700;color:#fff;margin-left:6px">🏆 Best Speaker</span><br>저궤도 위성 추진시스템 배관 유동해석 (참가자 선정 최우수 발표자) | Flowmaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
         | 2023.09.14 | Current Status of Domestic Development of Storable Bipropellant Thrusters<br>저장성 이원추진제 추력기 국내 개발현황 | 2023 Propulsion Division Autumn Workshop (KSAS & KSPE)<br>2023년도 추진부문 추계 워크샵 (한국항공우주학회, 한국추진공학회) |
 
----
+        ---
 
         ## Committee & Professional Service {#service}
 
@@ -52,7 +52,7 @@ sections:
         |--------|-------------|------|
         | 2025.03.01 – 2025.12.31 | Jeonnam Technopark<br>전남테크노파크 | Planning Committee Member, K-Startup Rocket Demonstration Support Center Establishment Project<br>K-스타트업로켓 실증 지원센터 구축사업 기획위원 |
 
----
+        ---
 
         ## Editorial & Peer Review Service {#editorial}
 
@@ -61,7 +61,7 @@ sections:
         | 2016.01.01–present | Korean Society of Mechanical Engineers (KSME)<br>대한기계학회 | Editorial Board Member, Journal of the KSME (기계저널)<br>기계저널 편집위원 |
         | 2025.07.01–present | Korean Society for Aeronautical and Space Sciences<br>한국항공우주학회 | Peer Reviewer, KSAS Journal (Korean edition)<br>한국항공우주학회지(국문지) 심사위원 |
 
----
+        ---
 
         ## Review & Evaluation {#review}
 
@@ -72,7 +72,7 @@ sections:
         | 2026.05–08 | NCS-Based National Technical Qualification Practical Examination Assessment Method Development — Electrical/Electronic Field, Robot Software Developer Engineer<br>NCS 기반 국가기술자격 실기시험 평가방법 개발 — 전기·전자분야 로봇소프트웨어개발기사 | Advisory Committee Member<br>자문위원 | Korea Institute of Robot and Convergence / Human Resources Development Service of Korea (HRD Korea)<br>로봇융합연구원 / 한국산업인력공단 |
         | 2026.06.02 | Space Transportation Technology Competitiveness Assessment Model Development — 1st Subcommittee<br>우주항공 기술경쟁력 진단모델 개발 — 우주수송 분야 1차 분과위원회 | Panel Member<br>분과위원 | Technovation Partners / Korea AeroSpace Administration (KASA)<br>㈜테크노베이션파트너스 / 우주항공청 |
 
----
+        ---
 
         ## Outreach & Mentoring {#outreach}
 
