@@ -11,7 +11,7 @@ sections:
 
         | Date | Title | Host / Venue |
         |------|-------|-------------|
-        | 2026.12.23 | Domestic Trends in Chemical Space Propulsion<br>국내 화학식 우주추진 동향 | Kyungpook National University (Dept. of Mechanical Engineering, invited by Prof. Jungpyo Lee)<br>경북대학교 기계공학과 (이정표 교수 초청) |
+        | 2026.12.23 | Chemical In-space Propulsion<br>국내 화학식 우주추진 동향 | Kyungpook National University (Dept. of Mechanical Engineering, invited by Prof. Jungpyo Lee)<br>경북대학교 기계공학과 (이정표 교수 초청) |
         | 2026.12.15 | Operation and Safety of Combustion Control Systems<br>연소제어 시스템 운용 및 안전 | Korea Aerospace Research Institute (KARI) |
         | 2026.11.20 | Lessons Learned from Space Propulsion System Development: A Practitioner’s Perspective<br>우주추진시스템 분야 경험 및 교훈 | Korea Aerospace Research Institute (KARI) |
         | 2026.10.26 | Past, Present, and Future of Korean Space Propulsion — and the Lunar Lander<br>대한민국 우주추진의 과거/현재/미래, 그리고 달착륙선 | SpaceRadar (주최: 박시수 대표) |
