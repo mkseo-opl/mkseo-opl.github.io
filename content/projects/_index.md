@@ -9,7 +9,7 @@ sections:
       text: |
         ## Ongoing
 
-        ### OPL — Orbital Propulsion Laboratory, Kyungil University
+        ### Orbital Propulsion Laboratory
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
@@ -18,7 +18,7 @@ sections:
         ---
 
         ## Upcoming
-        ### OPL — Orbital Propulsion Laboratory, Kyungil University
+        ### Orbital Propulsion Laboratory
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
