@@ -17,6 +17,15 @@ sections:
         | Analysis of Physical Properties, Theoretical Performance, and System-Level Considerations of MMH/NTO as a Function of NO Concentration in NTO, with a Review of Korean Regulations<br>NTO 내 NO 첨가량에 따른 MMH/NTO 이원추진제의 물성, 이론 성능, 시스템 고려사항 분석 및 국내 규제 검토 | PI | 2026.03 – 2026.12 | KIU |
         ---
 
+        ## Upcoming
+
+        | Project | Role | Period | Sponsor |
+        |---------|------|--------|---------|
+        | Project title to be announced<br>추후 공개 | PI | 2027.01 (contract expected) | KARI |
+        | Project title to be announced<br>추후 공개 | Participant | 2026.12 (preferred negotiation, contract expected) | ADD |
+
+        ---
+
         ## Previous
 
         ### Hanwha Aerospace, Space Division (2017 – 2026)
