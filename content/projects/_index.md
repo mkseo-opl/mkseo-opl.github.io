@@ -22,8 +22,8 @@ sections:
 
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
-        | Project title to be announced<br>추후 공개 | PI | 2027.01 (contract expected) | KARI |
-        | Project title to be announced<br>추후 공개 | Participant | 2026.12 (preferred negotiation, contract expected) | 방위사업청 |
+        | Project title to be announced<br>추후 공개 | PI | 2027.01 (contract expected) | Korea Aerospace Research Institute (KARI)<br>한국항공우주연구원 |
+        | Project title to be announced<br>추후 공개 | Participant | 2026.12 (preferred negotiation, contract expected) | Defense Acquisition Program Administration (DAPA)<br>방위사업청 |
 
         ---
 
