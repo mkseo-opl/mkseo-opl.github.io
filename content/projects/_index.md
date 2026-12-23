@@ -22,7 +22,7 @@ sections:
         | Project | Role | Period | Sponsor |
         |---------|------|--------|---------|
         | Project title to be announced<br>추후 공개 | PI | 2027.01 (contract expected) | KARI |
-        | Project title to be announced<br>추후 공개 | Participant | 2026.12 (preferred negotiation, contract expected) | ADD |
+        | Project title to be announced<br>추후 공개 | Participant | 2026.12 (preferred negotiation, contract expected) | 방위사업청 |
 
         ---
 
