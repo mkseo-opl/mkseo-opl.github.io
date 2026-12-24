@@ -59,8 +59,8 @@ sections:
 
         | Period | Journal / Society | Role |
         |--------|------------------|------|
-        | 2016.01.01–present | Korean Society of Mechanical Engineers (KSME)<br>대한기계학회 | Editorial Board Member, Journal of the KSME (기계저널)<br>기계저널 편집위원 |
         | 2025.07.01–present | Korean Society for Aeronautical and Space Sciences<br>한국항공우주학회 | Peer Reviewer, KSAS Journal (Korean edition)<br>한국항공우주학회지(국문지) 심사위원 |
+        | 2016.01.01–present | Korean Society of Mechanical Engineers (KSME)<br>대한기계학회 | Editorial Board Member, Journal of the KSME (기계저널)<br>기계저널 편집위원 |
 
         ---
 
