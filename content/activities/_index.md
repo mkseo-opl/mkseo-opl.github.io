@@ -43,9 +43,9 @@ sections:
 
         | Period | Organization | Role |
         |--------|-------------|------|
-        | 2026.07.01 – 2027.03.31 | Daedeoknet / Korea Innovation Cluster Foundation<br>대덕넷 / 연구개발특구진흥재단 | Operating Committee Member, 2026 Innovation Network – Ddingdong Space Aerospace Council<br>2026년 혁신주체 네트워크 띵동 우주항공 협의체 운영위원 |
-        | 2026.10–present | Defense Agency for Technology and Quality (DTaQ)<br>국방기술품질원 | Defense Technology Control List Protection Level Evaluator, Rocket Propulsion<br>국방기술통제목록 보호등급 평가위원 (로켓추진 분야) |
         | 2026.11.19 – 2028.11.18 | Korea AeroSpace Administration (KASA)<br>우주항공연구개발 연구시설장비 심의위원회 | Review Committee Member<br>심의위원 |
+        | 2026.10–present | Defense Agency for Technology and Quality (DTaQ)<br>국방기술품질원 | Defense Technology Control List Protection Level Evaluator, Rocket Propulsion<br>국방기술통제목록 보호등급 평가위원 (로켓추진 분야) |
+        | 2026.07.01 – 2027.03.31 | Daedeoknet / Korea Innovation Cluster Foundation<br>대덕넷 / 연구개발특구진흥재단 | Operating Committee Member, 2026 Innovation Network – Ddingdong Space Aerospace Council<br>2026년 혁신주체 네트워크 띵동 우주항공 협의체 운영위원 |
 
         ### Past
 
