@@ -13,7 +13,7 @@ sections:
         |------|-------|-------------|
         | 2026 | Special Award of the Administrator, Korea Aerospace Administration (KASA) (1st Place) — 1st KSAS Aerospace Industry & Policy Paper Competition<br>제1회 항공우주산업·정책 논문경진대회 1위 (우주항공청장 특별상) | Korean Society for Aeronautical & Space Sciences (KSAS)<br>한국항공우주학회 |
         | 2023 | Best Presentation Award — FlowMaster Korea User Conference (FMK 2023)<br>참가자 선정 최우수 발표자 — 플로우마스터코리아 유저컨퍼런스 | FlowMaster Korea Ltd.<br>플로우마스터코리아 주식회사 |
-        | 2021 | Certificate of Outstanding Contribution — KPLO (Danuri) Program<br>달 탐사 궤도선(다누리) 사업 유공 감사패 | KARI General Director<br>한국항공우주연구원장 |
+        | 2021 | Certificate of Appreciation — KPLO (Danuri) Program<br>달 탐사 궤도선(다누리) 사업 유공 감사장 | KPLO Program Manager<br>Director, Lunar Exploration Program Office |
         | 2020 | Bronze Award, Hanwha Challenge Award — KOMPSAT-7 Propulsion Subsystem Flight Model<br>한화 도전상 (동상) — 다목적실용위성 7호 추진계 비행모델 | HANWHA CEO<br>한화 사장 |
         | 2017 | Gold Prize — Hanwha Technology Awards (terminal-phase side-jet thruster)<br>한화 기술상 금상 (종말유도용 측추력기) | Hanwha<br>한화 |
         | 2014 | Top Award in R&D — Hanwha Challenge Award (active flow control system)<br>한화 챌린지 대상 — R&D 부문 (능동유동제어 시스템) | Hanwha<br>한화 |
