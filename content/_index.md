@@ -48,12 +48,6 @@ sections:
     content:
       title: Contact
       text: |
-        **Orbital Propulsion Laboratory (OPL)**  
-        궤도추진연구실
-
-
-
-
         Due to a campus IT security incident in November 2026, email to and from @kiu.ac.kr addresses may be unreliable. Please contact me at one of the addresses below.<br>
         2026년 11월 교내 전산시스템 보안 사고로 @kiu.ac.kr 메일의 수발신이 불안정합니다. 가급적 아래 메일 주소로 연락해 주시기 바랍니다.
 
