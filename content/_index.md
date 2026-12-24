@@ -57,7 +57,8 @@ sections:
         📧 [minkyoseo@kiu.kr](mailto:minkyoseo@kiu.kr)  
         📧 [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr)
 
-        2026년 11월 교내 전산시스템 해킹으로 @kiu.ac.kr 메일 계정이 수발신이 불안정하여, 가급적이면 minkyoseo@kaist.ac.kr 으로 연락바랍니다.
+        Due to a campus IT security incident in November 2026, email to and from @kiu.ac.kr addresses may be unreliable. Please contact me at [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr) where possible.<br>
+        2026년 11월 교내 전산시스템 보안 사고로 @kiu.ac.kr 메일의 수발신이 불안정합니다. 가급적 [minkyoseo@kaist.ac.kr](mailto:minkyoseo@kaist.ac.kr) 주소로 연락해 주시기 바랍니다.
 
 
 
